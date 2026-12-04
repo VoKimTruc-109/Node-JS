@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kết quả tìm kiếm</title>
+</head>
+<body>
+
+    <h1>KẾT QUẢ TÌM KIẾM / LỌC SẢN PHẨM</h1>
+
+    <h3><%= keyword %></h3>
+
+    <% if (products.length > 0) { %>
+
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Mã</th>
+                <th>Tên sản phẩm</th>
+                <th>Giá</th>
+                <th>Danh mục</th>
+                <th>Chi tiết</th>
+            </tr>
+
+            <% products.forEach(product => { %>
+            <tr>
+                <td><%= product.id %></td>
+                <td><%= product.name %></td>
+                <td>
+                    <%= product.price.toLocaleString('vi-VN') %> VNĐ
+                </td>
+                <td><%= product.category %></td>
+                <td>
+                    <a href="/products/<%= product.id %>">
+                        Xem chi tiết
+                    </a>
+                </td>
+            </tr>
+            <% }) %>
+
+        </table>
+
+    <% } else { %>
+
+        <p>Không tìm thấy sản phẩm phù hợp!</p>
+
+    <% } %>
+
+    <br>
+
+    <a href="/products">Quay lại danh sách sản phẩm</a>
+
+</body>
+</html>

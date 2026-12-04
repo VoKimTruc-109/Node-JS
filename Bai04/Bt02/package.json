@@ -1,0 +1,13 @@
+{
+  "name": "bai-4-express",
+  "version": "1.0.0",
+  "description": "Bai 4 - Express Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ejs": "^3.1.10"
+  }
+}

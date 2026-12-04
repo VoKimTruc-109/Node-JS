@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sản phẩm</title>
+</head>
+<body>
+
+    <h1>QUẢN LÝ SẢN PHẨM</h1>
+
+    <h2>Danh sách sản phẩm</h2>
+
+    <form action="/search" method="GET">
+        <input type="text" name="name"
+               placeholder="Nhập tên sản phẩm">
+        <button type="submit">Tìm kiếm</button>
+    </form>
+
+    <br>
+
+    <form action="/filter" method="GET">
+        <input type="number" name="maxPrice"
+               placeholder="Nhập giá tối đa">
+        <button type="submit">Lọc theo giá</button>
+    </form>
+
+    <br>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Mã sản phẩm</th>
+            <th>Tên sản phẩm</th>
+            <th>Giá</th>
+            <th>Danh mục</th>
+            <th>Chi tiết</th>
+        </tr>
+
+        <% products.forEach(product => { %>
+        <tr>
+            <td><%= product.id %></td>
+            <td><%= product.name %></td>
+            <td><%= product.price.toLocaleString('vi-VN') %> VNĐ</td>
+            <td><%= product.category %></td>
+            <td>
+                <a href="/products/<%= product.id %>">
+                    Xem chi tiết
+                </a>
+            </td>
+        </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

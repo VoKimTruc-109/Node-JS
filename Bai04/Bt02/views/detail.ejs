@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chi tiết sản phẩm</title>
+</head>
+<body>
+
+    <h1>CHI TIẾT SẢN PHẨM</h1>
+
+    <p><b>Mã sản phẩm:</b> <%= product.id %></p>
+
+    <p><b>Tên sản phẩm:</b> <%= product.name %></p>
+
+    <p><b>Giá:</b>
+        <%= product.price.toLocaleString('vi-VN') %> VNĐ
+    </p>
+
+    <p><b>Danh mục:</b> <%= product.category %></p>
+
+    <a href="/products">Quay lại danh sách</a>
+
+</body>
+</html>
