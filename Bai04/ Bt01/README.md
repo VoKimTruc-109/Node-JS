@@ -6,7 +6,7 @@
 
 Mở Terminal tại thư mục dự án và thực hiện lệnh:
 
-![tạo package]
+![tạo package](images/tao-package.png)
 
 Lệnh này tạo file `package.json` để quản lý thông tin và các thư viện của dự án.
 
@@ -14,9 +14,7 @@ Lệnh này tạo file `package.json` để quản lý thông tin và các thư 
 
 Thực hiện lệnh:
 
-```
-npm install express
-```
+![cài đặt express](images/cai-dat-express.png)
 
 Express.js được sử dụng để xây dựng server và định tuyến cho website.
 
