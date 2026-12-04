@@ -164,13 +164,13 @@ Build successful 🎉
 Your service is live 🎉
 ```
 
-![tạo link Render](images/tao-link-Render)
+![tạo link Render](images/tao-link-Render.png)
 
 Website được triển khai THÀNH CÔNG và có thể truy cập qua đường dẫn:
 
 https://node-js-4e4z.onrender.com
 
-![website chạy trên link](images/website-chay-tren-link)
+![website chạy trên link](images/website-chay-tren-link.png)
 
 ### 2.5. Kết quả website trên hosting
 
