@@ -194,6 +194,8 @@ Website sau khi triển khai có các Route:
 
 - Liên hệ: https://node-js-4e4z.onrender.com/contact
 
+![website chạy trên link](images/lien-he-tren-link.png)
+
 Kiểm tra lỗi 404:
 
 https://node-js-4e4z.onrender.com/abc
