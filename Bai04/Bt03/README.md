@@ -1,4 +1,4 @@
-# BÀI 4 – BT03: EXPRESS MIDDLEWARE
+﻿# BÀI 4 – BT03: EXPRESS MIDDLEWARE
 
 # PHẦN I. THỰC HIỆN CHƯƠNG TRÌNH TRÊN MÁY CÁ NHÂN (LOCALHOST)
 
@@ -265,17 +265,11 @@ Sau khi triển khai, Render hiển thị các thông tin:
 | Thời gian Deploy | 20 giây |
 | Gói dịch vụ | Free |
 
-### Hình ảnh minh chứng Deploy thành công
-
-![Render Deploy thành công và Logs](images/tao-Render-thanh-cong.png)
-
 ## 5. Đường link ứng dụng đã triển khai thành công
 
-**Đường dẫn ứng dụng trực tuyến:**  https://bt03-f1y7.onrender.com
+**Đường dẫn ứng dụng trực tuyến:** https://bt03-f1y7.onrender.com
 
 ### Kiểm tra các chức năng trên ứng dụng trực tuyến
-
-Sử dụng đường dẫn Render để kiểm tra:
 
 | STT | Đường dẫn | Chức năng |
 |---|---|---|
@@ -286,33 +280,38 @@ Sử dụng đường dẫn Render để kiểm tra:
 | 5 | `/stats` | Trang thống kê |
 | 6 | `/abc` | Kiểm tra lỗi 404 |
 
-Các đường dẫn kiểm tra trực tiếp:
+### Hình ảnh minh chứng triển khai trên Render
 
-- Trang chủ: https://bt03-f1y7.onrender.com/
+**1. Triển khai ứng dụng thành công trên Render**
 
-![Trang chủ](images/Trang-chu-tren-Render.png)
+![Triển khai Render thành công](images/tao-Render-thanh-cong.png)
 
-- Trang tin tức: https://bt03-f1y7.onrender.com/news
+**2. Trang chủ trên Render**
 
-![Trang tin tức](images/Trang-tin-tuc-tren-Render.png)
+![Trang chủ trên Render](images/Trang-chu-tren-Render.png)
 
-- Trang quản trị lỗi 403: https://bt03-f1y7.onrender.com/admin
+**3. Trang tin tức trên Render**
 
-![Trang quản trị lỗi 403](images/Admin-loi-403-tren-Render.png)
+![Trang tin tức trên Render](images/Trang-tin-tuc-tren-Render.png)
 
-- Trang quản trị thành công: https://bt03-f1y7.onrender.com/admin?code=123456
+**4. Admin trả về lỗi 403 trên Render**
 
-![Trang quản trị thành công](images/Admin-thanh-cong-tren-Render.png)
+![Admin lỗi 403 trên Render](images/Admin-loi-403-tren-Render.png)
 
-- Trang thống kê: https://bt03-f1y7.onrender.com/stats
+**5. Admin truy cập thành công trên Render**
 
-![Trang thống kê](images/Thong-ke-tren-Render.png)
+![Admin truy cập thành công trên Render](images/Admin-thanh-cong-tren-Render.png)
 
-- Trang lỗi 404: https://bt03-f1y7.onrender.com/abc
+**6. Trang thống kê trên Render**
 
-![Trang lỗi 404](images/Trang-loi-404-tren-Render.png)
+![Thống kê trên Render](images/Thong-ke-tren-Render.png)
 
-### 6. Quan sát Server Logs trên Render
+**7. Trang lỗi 404 trên Render**
+
+![Trang lỗi 404 trên Render](images/Trang-loi-404-tren-Render.png)
+
+### 8. Quan sát Server Logs trên Render
+
+Ảnh dưới đây ghi lại nhật ký hoạt động của máy chủ, bao gồm thời gian, phương thức HTTP và đường dẫn được truy cập.
 
 ![Server Logs trên Render](images/Logs-tren-Render.png)
-
