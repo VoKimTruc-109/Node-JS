@@ -177,18 +177,28 @@ https://node-js-4e4z.onrender.com
 Website sau khi triển khai có các Route:
 
 - Trang chủ: https://node-js-4e4z.onrender.com/
-- 
+
+![website chạy trên link](images/trang-chu-tren-link.png)
+  
 - Giới thiệu: https://node-js-4e4z.onrender.com/about
-- 
+
+![website chạy trên link](images/gioi-thieu-tren-link.png)
+ 
 - Kỹ năng: https://node-js-4e4z.onrender.com/skills
-- 
+
+![website chạy trên link](images/ky-nang-tren-link.png)
+
 - Sở thích: https://node-js-4e4z.onrender.com/hobbies
-- 
+
+![website chạy trên link](images/so-thich-tren-link.png)
+
 - Liên hệ: https://node-js-4e4z.onrender.com/contact
 
 Kiểm tra lỗi 404:
 
 https://node-js-4e4z.onrender.com/abc
+
+![website chạy trên link](images/trang-loi-tren-link.png)
 
 ## 3. Kết luận
 Đã thực hiện:
