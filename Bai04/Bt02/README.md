@@ -205,7 +205,7 @@ Các đường dẫn kiểm tra:
 
 ![Lọc sản phẩm theo giá](images/loc-sp-theo-gia-tren-link.png)
 
-- Trường hợp không tìm thấy sản phẩm: https://bt02-express.onrender.com/products/12
+- Trường hợp không tìm thấy sản phẩm: https://bt02-express.onrender.com/products/11
 
 ![Không tìm thấy sản phẩm](images/khong-tim-thay-sp-tren-link.png)
 
