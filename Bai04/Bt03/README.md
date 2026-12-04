@@ -311,3 +311,8 @@ Các đường dẫn kiểm tra trực tiếp:
 - Trang lỗi 404: https://bt03-f1y7.onrender.com/abc
 
 ![Trang lỗi 404](images/Trang-loi-404-tren-Render.png)
+
+### 6. Quan sát Server Logs trên Render
+
+![Server Logs trên Render](images/Logs-tren-Render.png)
+
