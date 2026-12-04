@@ -64,7 +64,7 @@ Lệnh này cài đặt các thư viện được khai báo trong `package.json`
 
 **Bước 3: Khởi chạy ứng dụng**
 
-![lệnh chạy ứng dụng](images/lenh-chạy-ung-dung.png)
+![lệnh chạy ứng dụng](images/lenh-chay-ung-dung.png)
 
 Sau khi chạy thành công, Terminal hiển thị thông báo server đang hoạt động tại cổng tương ứng.
 
