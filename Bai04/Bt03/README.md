@@ -78,11 +78,7 @@ Server đang chạy tại cổng 3000
 
 ### Bước 4: Truy cập chương trình
 
-Mở trình duyệt và nhập địa chỉ:
-
-```text
-http://localhost:3000
-```
+Mở trình duyệt và nhập địa chỉ:  http://localhost:3000
 
 ## 5. Kiểm tra các chức năng và kết quả
 
@@ -90,11 +86,7 @@ Sau khi khởi chạy máy chủ, tiến hành kiểm tra từng chức năng b�
 
 ### 5.1. Kiểm tra trang chủ
 
-Địa chỉ:
-
-```text
-http://localhost:3000/
-```
+Địa chỉ:  http://localhost:3000/
 
 Kết quả: Trang chủ hiển thị thành công.
 
@@ -102,11 +94,7 @@ Kết quả: Trang chủ hiển thị thành công.
 
 ### 5.2. Kiểm tra trang tin tức
 
-Địa chỉ:
-
-```text
-http://localhost:3000/news
-```
+Địa chỉ:  http://localhost:3000/news
 
 Kết quả: Trang tin tức hiển thị thành công.
 
@@ -114,11 +102,7 @@ Kết quả: Trang tin tức hiển thị thành công.
 
 ### 5.3. Kiểm tra bảo vệ trang quản trị – lỗi 403
 
-Địa chỉ:
-
-```text
-http://localhost:3000/admin
-```
+Địa chỉ:  http://localhost:3000/admin
 
 Kết quả: Khi không cung cấp mã truy cập, hệ thống từ chối quyền truy cập và trả về HTTP 403.
 
@@ -126,11 +110,7 @@ Kết quả: Khi không cung cấp mã truy cập, hệ thống từ chối quy�
 
 ### 5.4. Kiểm tra trang quản trị – truy cập thành công
 
-Địa chỉ:
-
-```text
-http://localhost:3000/admin?code=123456
-```
+Địa chỉ:  http://localhost:3000/admin?code=123456
 
 Kết quả: Khi nhập đúng mã truy cập `123456`, hệ thống cho phép truy cập trang quản trị.
 
@@ -138,11 +118,7 @@ Kết quả: Khi nhập đúng mã truy cập `123456`, hệ thống cho phép t
 
 ### 5.5. Kiểm tra trang thống kê
 
-Địa chỉ:
-
-```text
-http://localhost:3000/stats
-```
+Địa chỉ:  http://localhost:3000/stats
 
 Kết quả: Trang thống kê hiển thị số lượt truy cập được ghi nhận bởi Middleware.
 
@@ -150,11 +126,7 @@ Kết quả: Trang thống kê hiển thị số lượt truy cập được ghi
 
 ### 5.6. Kiểm tra đường dẫn không tồn tại – lỗi 404
 
-Địa chỉ:
-
-```text
-http://localhost:3000/abc
-```
+Địa chỉ:  http://localhost:3000/abc
 
 Kết quả: Khi truy cập đường dẫn không tồn tại, hệ thống hiển thị trang thông báo lỗi HTTP 404.
 
