@@ -310,11 +310,7 @@ Sau khi triển khai, Render hiển thị các thông tin:
 
 ![Trang lỗi 404 trên Render](images/Trang-loi-404-tren-Render.png)
 
-### 8. Quan sát Server Logs trên Render
-
-Ảnh dưới đây ghi lại nhật ký hoạt động của máy chủ, bao gồm thời gian, phương thức HTTP và đường dẫn được truy cập.
-
-![Server Logs trên Render](images/Logs-tren-Render.png)
+## 6. Quan sát Server Logs trên Render
 
 Ảnh dưới đây ghi lại nhật ký hoạt động của máy chủ, bao gồm thời gian, phương thức HTTP và đường dẫn được truy cập.
 
