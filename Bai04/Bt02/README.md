@@ -191,21 +191,21 @@ Các đường dẫn kiểm tra:
 
 - Danh sách sản phẩm: https://bt02-express.onrender.com/products
 
-![Danh sách sản phẩm](images/danh-sach-sp-tren-link.png)
+![Danh sách sản phẩm](images/danh-sach-tren-link.png)
 
-- Chi tiết sản phẩm: https://bt02-express.onrender.com/products/1
+- Chi tiết sản phẩm: https://bt02-express.onrender.com/products/2
 
 ![Chi tiết sản phẩm](images/chi-tiet-sp-tren-link.png)
 
-- Tìm kiếm sản phẩm: https://bt02-express.onrender.com/search?name=áo
+- Tìm kiếm sản phẩm: https://bt02-express.onrender.com/search?name=túi
 
 ![Tìm kiếm sản phẩm](images/tim-kiem-sp-tren-link.png)
 
 - Lọc sản phẩm theo giá: https://bt02-express.onrender.com/filter?maxPrice=400000
 
-![Lọc sản phẩm theo giá](images/tim-kiem-sp-tren-link.png)
+![Lọc sản phẩm theo giá](images/loc-sp-theo-gia-tren-link.png)
 
-- Trường hợp không tìm thấy sản phẩm: https://bt02-express.onrender.com/products/11
+- Trường hợp không tìm thấy sản phẩm: https://bt02-express.onrender.com/products/12
 
 ![Không tìm thấy sản phẩm](images/khong-tim-thay-sp-tren-link.png)
 
