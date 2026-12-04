@@ -50,9 +50,7 @@ Cấu hình lệnh chạy trong `package.json`:
 
 Khởi chạy ứng dụng bằng lệnh:
 
-```
-npm start
-```
+![chạy ứng dung bằng lệnh](images/chay-ung-dung-bang-lenh.png)
 
 Khi server chạy thành công, truy cập địa chỉ:
 
@@ -62,31 +60,43 @@ http://localhost:3000
 
 Website hiển thị giao diện cá nhân với menu điều hướng giữa các trang.
 
-#### Trang chủ
+#### Trang chủ  
 
 http://localhost:3000/ 
+
+![trang chủ](images/trang-chu.png)
 
 #### Trang giới thiệu
 
 http://localhost:3000/about
 
+![giới thiệu](images/gioi-thieu.png)
+
 #### Trang kỹ năng
 
 http://localhost:3000/skills
+
+![kỹ năng](images/ky-nang.png)
 
 #### Trang sở thích
 
 http://localhost:3000/hobbies
 
+![sở thích](images/so-thich.png)
+
 #### Trang liên hệ
 
 http://localhost:3000/contact
+
+![liên hệ](images/lien-he.png)
 
 #### Kiểm tra lỗi 404
 
 Truy cập một đường dẫn không tồn tại, ví dụ:
 
 http://localhost:3000/abc 
+
+![trang lỗi 404](images/trang-loi-404.png)
 
 ## PHẦN 2: TRIỂN KHAI WEBSITE TRÊN FREE HOST
 
@@ -154,9 +164,13 @@ Build successful 🎉
 Your service is live 🎉
 ```
 
+![tạo link Render](images/tao-link-Render)
+
 Website được triển khai THÀNH CÔNG và có thể truy cập qua đường dẫn:
 
 https://node-js-4e4z.onrender.com
+
+![website chạy trên link](images/website-chay-tren-link)
 
 ### 2.5. Kết quả website trên hosting
 
