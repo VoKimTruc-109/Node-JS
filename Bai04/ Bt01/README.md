@@ -6,9 +6,7 @@
 
 Mở Terminal tại thư mục dự án và thực hiện lệnh:
 
-```
-npm init -y
-```
+![tạo package]
 
 Lệnh này tạo file `package.json` để quản lý thông tin và các thư viện của dự án.
 
