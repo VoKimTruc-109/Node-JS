@@ -1,20 +1,30 @@
 # BÀI 4 – BT03: EXPRESS MIDDLEWARE
 
-## I. THỰC HIỆN CHƯƠNG TRÌNH TRÊN MÁY CÁ NHÂN (LOCALHOST)
+# PHẦN I. THỰC HIỆN CHƯƠNG TRÌNH TRÊN MÁY CÁ NHÂN (LOCALHOST)
 
-### 1. Giới thiệu bài tập
+## 1. Giới thiệu bài tập
 
-Xây dựng ứng dụng web sử dụng Node.js và Express Framework để tìm hiểu và thực hành Middleware.
+Xây dựng ứng dụng web sử dụng Node.js và Express Framework để thực hành Express Middleware.
 
 Các chức năng chính:
-- Sử dụng Middleware toàn cục để ghi nhận thông tin mỗi yêu cầu gửi đến máy chủ.
-- Hiển thị thời gian truy cập, phương thức HTTP và đường dẫn được yêu cầu.
+- Sử dụng Middleware toàn cục để ghi nhận thông tin các yêu cầu gửi đến máy chủ.
+- Ghi nhận thời gian truy cập, phương thức HTTP và đường dẫn truy cập.
 - Đếm tổng số lượt truy cập.
-- Xây dựng chức năng bảo vệ trang quản trị bằng mã truy cập.
-- Xây dựng trang thống kê số lượt truy cập.
-- Xử lý các đường dẫn không tồn tại bằng trang thông báo lỗi 404.
+- Bảo vệ trang quản trị bằng mã truy cập.
+- Hiển thị trang thống kê số lượt truy cập.
+- Xử lý đường dẫn không tồn tại bằng trang thông báo lỗi 404.
 
-### 2. Cấu trúc thư mục
+## 2. Môi trường thực hiện
+
+- Hệ điều hành: Windows.
+- Ngôn ngữ: JavaScript.
+- Môi trường chạy: Node.js.
+- Framework: Express.
+- Template Engine: EJS.
+- Công cụ: Visual Studio Code, PowerShell và trình duyệt web.
+- Địa chỉ chạy trên máy cá nhân: `http://localhost:3000`.
+
+## 3. Cấu trúc thư mục chương trình
 
 ```text
 Bt03/
@@ -30,154 +40,164 @@ Bt03/
 │   ├── admin.ejs
 │   ├── stats.ejs
 │   └── error.ejs
-│
-└── images/
-    ├── Trang-chu.png
-    ├── Trang-tin-tuc.png
-    ├── Admin-bao-loi-403.png
-    ├── Admin-truy-cap-thanh-cong.png
-    ├── Trang-thong-ke.png
-    └── Trang-loi-404.png
 ```
 
-### 3. Các bước thực hiện
+## 4. Các lệnh thực hiện trên máy cá nhân
 
-**Bước 1: Mở thư mục bài tập**
+### Bước 1: Mở thư mục bài tập
 
-Mở Visual Studio Code hoặc PowerShell, di chuyển đến thư mục Bt03:
+Mở PowerShell và di chuyển đến thư mục chứa mã nguồn:
 
 ```powershell
 cd "D:\vkt\CD-CNTT18A\Bài 4\Bt03"
 ```
 
-**Bước 2: Cài đặt các thư viện cần thiết**
+### Bước 2: Cài đặt các thư viện
 
-Thực hiện lệnh:
+Chạy lệnh:
 
-```bash
-npm install
+```powershell
+npm.cmd install
 ```
 
-Lệnh này cài đặt các thư viện được khai báo trong `package.json` để ứng dụng có thể hoạt động.
+Lệnh này cài đặt các thư viện được khai báo trong tập tin `package.json`.
 
-**Bước 3: Khởi chạy ứng dụng**
+### Bước 3: Khởi chạy chương trình
 
-Thực hiện lệnh:
+Chạy lệnh:
 
-```bash
+```powershell
 node app.js
 ```
 
-Khi máy chủ khởi động thành công, kết quả hiển thị trong cửa sổ Terminal:
+Khi máy chủ khởi động thành công, Terminal hiển thị:
 
 ```text
 Server đang chạy tại cổng 3000
 ```
 
-**Bước 4: Truy cập ứng dụng**
+### Bước 4: Truy cập chương trình
 
-Mở trình duyệt và truy cập địa chỉ:
+Mở trình duyệt và nhập địa chỉ:
 
 ```text
 http://localhost:3000
 ```
 
-### 4. Kiểm tra các chức năng
+## 5. Kiểm tra các chức năng và kết quả
 
-Sau khi khởi chạy máy chủ, tiến hành kiểm tra lần lượt các đường dẫn sau:
+Sau khi khởi chạy máy chủ, tiến hành kiểm tra từng chức năng bằng trình duyệt.
 
-| STT | Đường dẫn | Chức năng | Kết quả mong đợi |
-|---|---|---|---|
-| 1 | `http://localhost:3000/` | Trang chủ | HTTP 200 |
-| 2 | `http://localhost:3000/news` | Trang tin tức | HTTP 200 |
-| 3 | `http://localhost:3000/admin` | Truy cập quản trị không có mã | HTTP 403 |
-| 4 | `http://localhost:3000/admin?code=123456` | Truy cập quản trị với mã hợp lệ | HTTP 200 |
-| 5 | `http://localhost:3000/stats` | Trang thống kê lượt truy cập | HTTP 200 |
-| 6 | `http://localhost:3000/abc` | Kiểm tra đường dẫn không tồn tại | HTTP 404 |
+### 5.1. Kiểm tra trang chủ
 
-**Kết quả kiểm tra từng chức năng:**
+Địa chỉ:
 
-**4.1. Trang chủ**
-
-Truy cập `http://localhost:3000/`.
-
-![Trang chủ](images/Trang-chu.png)
+```text
+http://localhost:3000/
+```
 
 Kết quả: Trang chủ hiển thị thành công.
 
-**4.2. Trang tin tức**
+![Kết quả trang chủ](images/Trang-chu.png)
 
-Truy cập `http://localhost:3000/news`.
+### 5.2. Kiểm tra trang tin tức
 
-![Trang tin tức](images/Trang-tin-tuc.png)
+Địa chỉ:
+
+```text
+http://localhost:3000/news
+```
 
 Kết quả: Trang tin tức hiển thị thành công.
 
-**4.3. Kiểm tra bảo vệ trang quản trị – lỗi 403**
+![Kết quả trang tin tức](images/Trang-tin-tuc.png)
 
-Truy cập `http://localhost:3000/admin` khi chưa cung cấp mã truy cập.
+### 5.3. Kiểm tra bảo vệ trang quản trị – lỗi 403
 
-![Admin lỗi 403](images/Admin-bao-loi-403.png)
+Địa chỉ:
 
-Kết quả: Hệ thống từ chối truy cập và trả về mã HTTP 403.
+```text
+http://localhost:3000/admin
+```
 
-**4.4. Kiểm tra bảo vệ trang quản trị – truy cập thành công**
+Kết quả: Khi không cung cấp mã truy cập, hệ thống từ chối quyền truy cập và trả về HTTP 403.
 
-Truy cập `http://localhost:3000/admin?code=123456`.
+![Kết quả lỗi 403](images/Admin-bao-loi-403.png)
 
-![Admin truy cập thành công](images/Admin-truy-cap-thanh-cong.png)
+### 5.4. Kiểm tra trang quản trị – truy cập thành công
 
-Kết quả: Người dùng nhập đúng mã truy cập và được phép vào trang quản trị.
+Địa chỉ:
 
-**4.5. Trang thống kê**
+```text
+http://localhost:3000/admin?code=123456
+```
 
-Truy cập `http://localhost:3000/stats`.
+Kết quả: Khi nhập đúng mã truy cập `123456`, hệ thống cho phép truy cập trang quản trị.
 
-![Trang thống kê](images/Trang-thong-ke.png)
+![Kết quả truy cập Admin thành công](images/Admin-truy-cap-thanh-cong.png)
+
+### 5.5. Kiểm tra trang thống kê
+
+Địa chỉ:
+
+```text
+http://localhost:3000/stats
+```
 
 Kết quả: Trang thống kê hiển thị số lượt truy cập được ghi nhận bởi Middleware.
 
-**4.6. Kiểm tra đường dẫn không tồn tại – lỗi 404**
+![Kết quả trang thống kê](images/Trang-thong-ke.png)
 
-Truy cập `http://localhost:3000/abc`.
+### 5.6. Kiểm tra đường dẫn không tồn tại – lỗi 404
 
-![Trang lỗi 404](images/Trang-loi-404.png)
+Địa chỉ:
 
-Kết quả: Hệ thống hiển thị trang thông báo lỗi 404 khi người dùng truy cập đường dẫn không tồn tại.
+```text
+http://localhost:3000/abc
+```
 
-### 5. Kết quả chạy trên máy cá nhân
+Kết quả: Khi truy cập đường dẫn không tồn tại, hệ thống hiển thị trang thông báo lỗi HTTP 404.
 
-Sau khi thực hiện các bước trên, ứng dụng hoạt động thành công trên localhost.
+![Kết quả lỗi 404](images/Trang-loi-404.png)
 
-Các chức năng đã kiểm tra:
-- Trang chủ hoạt động bình thường.
-- Trang tin tức hoạt động bình thường.
-- Middleware ghi nhận thời gian, phương thức HTTP và đường dẫn truy cập.
-- Chức năng bảo vệ trang quản trị hoạt động đúng.
-- Mã truy cập không hợp lệ bị từ chối với HTTP 403.
-- Mã truy cập hợp lệ được chấp nhận với HTTP 200.
-- Trang thống kê hiển thị số lượt truy cập.
-- Đường dẫn không tồn tại trả về HTTP 404.
+## 6. Kết quả cuối cùng trên máy cá nhân
 
-**Kết luận phần I:** Hoàn thành các yêu cầu thực hành Express Middleware trên máy tính cá nhân.
+Sau khi thực hiện các bước cài đặt, khởi chạy và kiểm tra, chương trình hoạt động thành công trên địa chỉ `http://localhost:3000`.
+
+| STT | Chức năng kiểm tra | Kết quả |
+|---|---|---|
+| 1 | Trang chủ `/` | HTTP 200 – Thành công |
+| 2 | Trang tin tức `/news` | HTTP 200 – Thành công |
+| 3 | Trang quản trị `/admin` | HTTP 403 – Từ chối truy cập |
+| 4 | Trang quản trị `/admin?code=123456` | HTTP 200 – Truy cập thành công |
+| 5 | Trang thống kê `/stats` | HTTP 200 – Thành công |
+| 6 | Đường dẫn `/abc` | HTTP 404 – Không tìm thấy |
+
+**Kết luận phần I:** Hoàn thành việc xây dựng, chạy thử và kiểm tra các chức năng của ứng dụng Express Middleware trên máy tính cá nhân.
 
 ---
 
-## II. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOST (RENDER)
+# PHẦN II. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOST (RENDER)
 
-### 1. Giới thiệu
+## 1. Giới thiệu
 
-Sử dụng dịch vụ Render để triển khai ứng dụng Node.js lên môi trường Internet bằng gói Free.
+Sử dụng nền tảng Render để triển khai ứng dụng Node.js lên Internet bằng gói dịch vụ Free.
 
-Mã nguồn được lưu trữ trên GitHub và Render kết nối trực tiếp với repository để lấy mã nguồn, cài đặt thư viện và khởi chạy ứng dụng.
+Mã nguồn được lưu trữ trên GitHub. Render kết nối với repository để lấy mã nguồn, cài đặt thư viện và khởi chạy ứng dụng trực tuyến.
 
-### 2. Đưa mã nguồn lên GitHub
+- Nền tảng triển khai: Render.
+- Loại dịch vụ: Web Service.
+- Gói sử dụng: Free.
+- Repository GitHub: `VoKimTruc-109/Node-JS`.
+- Nhánh mã nguồn: `main`.
 
-Repository GitHub:
+## 2. Đưa mã nguồn lên GitHub
+
+Repository:
 
 https://github.com/VoKimTruc-109/Node-JS
 
-Thư mục chứa bài tập:
+Thư mục bài tập:
 
 ```text
 Node-JS/
@@ -191,110 +211,131 @@ Node-JS/
         └── images/
 ```
 
-Các lệnh sử dụng để cập nhật mã nguồn:
+Các lệnh sử dụng để cập nhật mã nguồn lên GitHub:
 
-```bash
+```powershell
 git add .gitignore Bai04/Bt03
 git commit -m "Add Bai04 Bt03 Express Middleware"
+git pull --rebase origin main
 git push origin main
 ```
 
-Trong đó:
-- `git add`: Đưa các tập tin cần cập nhật vào vùng chuẩn bị commit.
-- `git commit`: Lưu lại nội dung thay đổi.
-- `git push`: Đẩy mã nguồn lên GitHub.
+Ý nghĩa:
+- `git add`: Đưa các tập tin thay đổi vào vùng chuẩn bị commit.
+- `git commit`: Lưu lại phiên bản thay đổi của mã nguồn.
+- `git pull --rebase`: Đồng bộ các thay đổi mới nhất từ GitHub.
+- `git push`: Đẩy mã nguồn lên repository GitHub.
 
-### 3. Tạo Web Service trên Render
+Kết quả: Mã nguồn Bt03 được cập nhật thành công lên nhánh `main` của repository.
 
-Truy cập trang web:
+## 3. Các bước triển khai trên Render
+
+### Bước 1: Truy cập Render
+
+Truy cập:
 
 https://render.com/
 
-Đăng nhập Render bằng tài khoản phù hợp và thực hiện các bước:
-
-**Bước 1: Tạo dịch vụ mới**
+Đăng nhập tài khoản Render và chọn chức năng tạo dịch vụ mới:
 
 - Chọn **New**.
 - Chọn **Web Service**.
 - Kết nối tài khoản GitHub.
 - Chọn repository `VoKimTruc-109/Node-JS`.
 
-**Bước 2: Cấu hình dịch vụ**
+### Bước 2: Cấu hình Web Service
 
-Nhập các thông tin:
+Thiết lập các thông tin sau:
 
-| Thuộc tính | Giá trị |
+| Thuộc tính | Giá trị cấu hình |
 |---|---|
-| Name | `bt03-express-middleware` |
+| Name | `Bt03` |
 | Language | Node |
 | Branch | `main` |
+| Region | Virginia (US East) |
 | Root Directory | `Bai04/Bt03` |
 | Build Command | `npm install` |
 | Start Command | `node app.js` |
-| Instance Type | Free |
+| Instance Type | Free – $0/month |
 
-**Lưu ý:** Root Directory phải là `Bai04/Bt03` vì tập tin `app.js` và `package.json` của bài tập nằm trong thư mục này.
+**Giải thích cấu hình:**
 
-**Bước 3: Triển khai ứng dụng**
+- Root Directory `Bai04/Bt03`: Xác định thư mục chứa mã nguồn của bài tập.
+- Build Command `npm install`: Cài đặt các thư viện cần thiết.
+- Start Command `node app.js`: Khởi chạy máy chủ Node.js.
+- Instance Type Free: Sử dụng gói miễn phí của Render.
 
-- Chọn gói Free.
-- Nhấn **Deploy Web Service**.
-- Chờ Render tải mã nguồn từ GitHub.
-- Render tự động cài đặt các thư viện bằng lệnh `npm install`.
-- Sau khi cài đặt hoàn tất, Render chạy ứng dụng bằng lệnh `node app.js`.
+### Bước 3: Tiến hành Deploy
 
-Ứng dụng cần sử dụng biến môi trường `process.env.PORT` để nhận cổng do Render cung cấp.
+Sau khi hoàn thành cấu hình:
 
-### 4. Kiểm tra ứng dụng sau khi triển khai
+1. Kiểm tra lại các thông tin đã nhập.
+2. Chọn **Deploy Web Service**.
+3. Chờ Render tải mã nguồn từ GitHub.
+4. Render tự động thực hiện lệnh `npm install`.
+5. Render khởi chạy ứng dụng bằng lệnh `node app.js`.
+6. Kiểm tra trạng thái triển khai cho đến khi hiển thị **Deploy succeeded** và **Live**.
 
-Sau khi Render thông báo triển khai thành công, truy cập đường dẫn ứng dụng được Render cấp.
+Ứng dụng sử dụng biến môi trường `process.env.PORT` để nhận cổng do Render cung cấp.
 
-**Đường link ứng dụng đã triển khai:**
+## 4. Kết quả triển khai trên Render
 
-`[CẬP NHẬT LINK RENDER CỦA BT03 SAU KHI DEPLOY THÀNH CÔNG]`
+Sau khi triển khai, Render hiển thị các thông tin:
 
-Tiến hành kiểm tra các chức năng trên ứng dụng trực tuyến:
+| Nội dung | Kết quả |
+|---|---|
+| Tên dịch vụ | Bt03 |
+| Trạng thái | Deploy succeeded – Live |
+| Build | Build successful |
+| Lệnh khởi chạy | `node app.js` |
+| Cổng máy chủ trong Logs | 10000 |
+| Commit triển khai | `4d511e4` |
+| Thời gian Deploy | 20 giây |
+| Gói dịch vụ | Free |
 
-| STT | Đường dẫn | Chức năng kiểm tra |
+### Hình ảnh minh chứng Deploy thành công
+
+![Render Deploy thành công và Logs](images/tao-Render-thanh-cong.png)
+
+## 5. Đường link ứng dụng đã triển khai thành công
+
+**Đường dẫn ứng dụng trực tuyến:**  https://bt03-f1y7.onrender.com
+
+### Kiểm tra các chức năng trên ứng dụng trực tuyến
+
+Sử dụng đường dẫn Render để kiểm tra:
+
+| STT | Đường dẫn | Chức năng |
 |---|---|---|
 | 1 | `/` | Trang chủ |
 | 2 | `/news` | Trang tin tức |
 | 3 | `/admin` | Kiểm tra lỗi 403 |
-| 4 | `/admin?code=123456` | Kiểm tra truy cập quản trị |
+| 4 | `/admin?code=123456` | Kiểm tra truy cập trang quản trị |
 | 5 | `/stats` | Trang thống kê |
 | 6 | `/abc` | Kiểm tra lỗi 404 |
 
-**Hình ảnh minh chứng triển khai trên Render:**
+Các đường dẫn kiểm tra trực tiếp:
 
-- Ảnh 1: Giao diện cấu hình Web Service trên Render.
-- Ảnh 2: Quá trình Build và Deploy thành công.
-- Ảnh 3: Giao diện ứng dụng sau khi triển khai.
-- Ảnh 4: Logs hiển thị các yêu cầu truy cập.
+- Trang chủ: https://bt03-f1y7.onrender.com/
 
-*Bổ sung ảnh chụp thực tế sau khi triển khai thành công.*
+![Trang chủ](images/Trang-chu-tren-Render.png)
 
-### 5. Kết quả triển khai
+- Trang tin tức: https://bt03-f1y7.onrender.com/news
 
-Sau khi triển khai thành công trên Render:
-- Ứng dụng có thể truy cập thông qua đường dẫn Internet.
-- Render lấy mã nguồn trực tiếp từ GitHub.
-- Các thư viện được cài đặt tự động.
-- Máy chủ Node.js được khởi chạy trên môi trường Free Host.
-- Có thể kiểm tra các chức năng của ứng dụng thông qua trình duyệt.
+![Trang tin tức](images/Trang-tin-tuc-tren-Render.png)
 
-**Kết luận phần II:** Hoàn thành triển khai ứng dụng Express Middleware lên nền tảng Render bằng gói Free sau khi xác nhận đường dẫn hoạt động.
+- Trang quản trị lỗi 403: https://bt03-f1y7.onrender.com/admin
 
----
+![Trang quản trị lỗi 403](images/Admin-loi-403-tren-Render.png)
 
-## III. KẾT LUẬN
+- Trang quản trị thành công: https://bt03-f1y7.onrender.com/admin?code=123456
 
-Qua bài thực hành, em đã:
-- Hiểu cách xây dựng ứng dụng web bằng Node.js và Express Framework.
-- Biết cách sử dụng Middleware để xử lý các yêu cầu HTTP.
-- Thực hành ghi nhận thời gian, phương thức và đường dẫn truy cập.
-- Xây dựng chức năng kiểm tra quyền truy cập trang quản trị.
-- Biết cách xử lý lỗi HTTP 403 và HTTP 404.
-- Biết cách quản lý mã nguồn bằng Git và GitHub.
-- Thực hành triển khai ứng dụng Node.js lên Render bằng gói Free.
+![Trang quản trị thành công](images/Admin-thanh-cong-tren-Render.png)
 
-**Bài tập Bt03 – Express Middleware hoàn thành phần thực hành trên localhost. Phần triển khai trực tuyến được xác nhận sau khi ứng dụng Render hoạt động thành công.**
+- Trang thống kê: https://bt03-f1y7.onrender.com/stats
+
+![Trang thống kê](images/Thong-ke-tren-Render.png)
+
+- Trang lỗi 404: https://bt03-f1y7.onrender.com/abc
+
+![Trang lỗi 404](images/Trang-loi-404-tren-Render.png)
