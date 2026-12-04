@@ -315,3 +315,8 @@ Sau khi triển khai, Render hiển thị các thông tin:
 Ảnh dưới đây ghi lại nhật ký hoạt động của máy chủ, bao gồm thời gian, phương thức HTTP và đường dẫn được truy cập.
 
 ![Server Logs trên Render](images/Logs-tren-Render.png)
+
+Ảnh dưới đây ghi lại nhật ký hoạt động của máy chủ, bao gồm thời gian, phương thức HTTP và đường dẫn được truy cập.
+
+![Server Logs trên Render](images/Logs-tren-Render.png)
+
