@@ -202,7 +202,7 @@ Minh chứng kiểm thử:
 
 - ## Tìm kiếm sách theo mã
 
-![Tìm kiếm](images/images/TN1/Tim-kiem.1.jpg)
+![Tìm kiếm](images/TN1/Tim-kiem.1.jpg)
 
  ## Tìm kiếm sách theo tên sách
 
@@ -320,15 +320,15 @@ Kết quả: Các chức năng chính đã được kiểm tra thành công trê
 
 ## Trước cải tiến của giao diện trên đt và ô tìm kiếm 
 
-![Trước cải tiến](images/Truoc-cai-tien.1.jpg)
+![Trước cải tiến](images/Truoc-khi-cai-tien.1.jpg)
 
-![Trước cải tiến](images/Truoc-cai-tien.2.jpg)
+![Trước cải tiến](images/Truoc-khi-cai-tien.2.jpg)
 
 ## Sau cải tiến của giao diện trên đt và ô tìm kiếm 
 
-![Sau cải tiến](images/Sau-cai-tien.1.jpg)
+![Sau cải tiến](images/Sau-khi-cai-tien.1.jpg)
 
-![Sau cải tiến](images/Sau-cai-tien.2.jpg)
+![Sau cải tiến](images/Sau--cai-tien.2.jpg)
 
 ## PHẦN II. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOST (RENDER)
 
