@@ -133,19 +133,19 @@ Một số trường hợp kiểm tra:
 
 **Trường hợp 1: Để trống họ tên**
 
-![Kiểm tra dữ liệu trống](images/kiem-tra-du-lieu-dau-vao.1.png)
+![Kiểm tra dữ liệu trống](images/Kiem-tra-du-lieu-dau-vao.1.png)
 
 **Trường hợp 2: Nhập điểm không hợp lệ, nhỏ hơn hoặc bằng 10**
 
-![Kiểm tra điểm không hợp lệ](images/kiem-tra-du-lieu-dau-vao.2.png)
+![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.2.png)
 
 **Trường hợp 3: Nhập điểm không hợp lệ, lớn hơn hoặc bằng 0**
 
-![Kiểm tra điểm không hợp lệ](images/kiem-tra-du-lieu-dau-vao.3.png)
+![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.3.png)
 
 **Trường hợp 4: Để trống thông tin điểm**
 
-![Kiểm tra dữ liệu trống](images/kiem-tra-du-lieu-dau-vao.4.png)
+![Kiểm tra dữ liệu trống](images/Kiem-tra-du-lieu-dau-vao.4.png)
 
 ## 1.6. Xử lý lỗi bằng Middleware
 
