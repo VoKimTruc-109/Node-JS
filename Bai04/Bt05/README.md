@@ -178,135 +178,135 @@ Minh chứng kiểm thử:
 
 - ## Danh sách
 
-![Danh sách](images/TN1/Danh-sach.png)
+![Danh sách](images/TN1/Danh-sach.jpg)
 
 - ## Thêm sách
 
-![Thêm sách](images/TN1/Them-sach.png)
+![Thêm sách](images/TN1/Them-sach.jpg)
 
 - ## Báo lỗi 1: Trùng mã sách
 
-![Báo lỗi](images/TN1/Bao-loi.1.png)
+![Báo lỗi](images/TN1/Bao-loi.1.jpg)
 
 - ## Báo lỗi 2: Năm xuất bản không hợp lệ
 
-![Báo lỗi](images/TN1/Bao-loi.2.png)
+![Báo lỗi](images/TN1/Bao-loi.2.jpg)
 
 - ## Báo lỗi 3: Số lượng là số nguyên KHÔNG âm
 
-![Báo lỗi](images/TN1/Bao-loi.3.png)
+![Báo lỗi](images/TN1/Bao-loi.3.jpg)
 
 - ## Cập nhật sách
 
-![Cập nhật](images/TN1/Chinh-sua.png)
+![Cập nhật](images/TN1/Chinh-sua.jpg)
 
 - ## Tìm kiếm sách theo mã
 
-![Tìm kiếm](images/images/TN1/Tim-kiem.1.png)
+![Tìm kiếm](images/images/TN1/Tim-kiem.1.jpg)
 
  ## Tìm kiếm sách theo tên sách
 
-![Tìm kiếm](images/TN1/Tim-kiem.2.png)
+![Tìm kiếm](images/TN1/Tim-kiem.2.jpg)
 
  ## Tìm kiếm sách theo tên tác giả
 
-![Tìm kiếm](images/TN1/Tim-kiem.3.png)
+![Tìm kiếm](images/TN1/Tim-kiem.3.jpg)
 
 - ## Tìm kiếm sách không hợp lệ
 
-![Tìm kiếm](images/TN1/Tim-kiem.4.png)
+![Tìm kiếm](images/TN1/Tim-kiem.4.jpg)
 
 ## Xác nhận xóa 
 
-![Xóa](images/TN1/Xoa.png)
+![Xóa](images/TN1/Xoa.jpg)
 
 **Người thử nghiệm 2 – TN2**
 
 - ## Thêm sách
 
-![Thêm sách](images/TN2/Them-sach.png)
+![Thêm sách](images/TN2/Them-sach.jpg)
 
 - ## Báo lỗi 1: Trùng mã sách
 
-![Báo lỗi](images/TN2/Bao-loi.1.png)
+![Báo lỗi](images/TN2/Bao-loi.1.jpg)
 
 - ## Báo lỗi 2: Năm xuất bản không hợp lệ
 
-![Báo lỗi](images/TN2/Bao-loi.2.png)
+![Báo lỗi](images/TN2/Bao-loi.2.jpg)
 
 - ## Báo lỗi 3: Số lượng là số nguyên KHÔNG âm
 
-![Báo lỗi](images/TN2/Bao-loi.3.png)
+![Báo lỗi](images/TN2/Bao-loi.3.jpg)
 
 - ## Cập nhật sách
 
-![Cập nhật](images/TN2/Chinh-sua.png)
+![Cập nhật](images/TN2/Chinh-sua.jpg)
 
 - ## Chi tiết
 
-![Chi tiết](images/TN2/Chi-tiet.png)
+![Chi tiết](images/TN2/Chi-tiet.jpg)
 
 - ## Tìm kiếm sách theo mã
 
-![Tìm kiếm](images/TN2/Tim-kiem.1.png)
+![Tìm kiếm](images/TN2/Tim-kiem.1.jpg)
 
  ## Tìm kiếm sách theo tên sách
 
-![Tìm kiếm](images/TN2/Tim-kiem.2.png)
+![Tìm kiếm](images/TN2/Tim-kiem.2.jpg)
 
  ## Tìm kiếm sách theo tên tác giả
 
-![Tìm kiếm](images/TN2/Tim-kiem.3.png)
+![Tìm kiếm](images/TN2/Tim-kiem.3.jpg)
 
 - ## Tìm kiếm sách không hợp lệ
 
-![Tìm kiếm](images/TN2/Tim-kiem.4.png)
+![Tìm kiếm](images/TN2/Tim-kiem.4.jpg)
 
 ## Xác nhận xóa 
 
-![Xóa](images/TN2/Xoa.png)
+![Xóa](images/TN2/Xoa.jpg)
 
 **Người thử nghiệm 3 – TN3**
 
 - ## Thêm sách
 
-![Thêm sách](images/TN3/Them-sach.png)
+![Thêm sách](images/TN3/Them-sach.jpg)
 
 - ## Báo lỗi 1: Trùng mã sách
 
-![Báo lỗi](images/TN3/Bao-loi.1.png)
+![Báo lỗi](images/TN3/Bao-loi.1.jpg)
 
 - ## Báo lỗi 2: Năm xuất bản không hợp lệ
 
-![Báo lỗi](images/TN3/Bao-loi.2.png)
+![Báo lỗi](images/TN3/Bao-loi.2.jpg)
 
 - ## Báo lỗi 3: Số lượng là số nguyên KHÔNG âm
 
-![Báo lỗi](images/TN3/Bao-loi.3.png)
+![Báo lỗi](images/TN3/Bao-loi.3.jpg)
 
 - ## Chi tiết
 
-![Chi tiết](images/TN3/Chi-tiet.png)
+![Chi tiết](images/TN3/Chi-tiet.jpg)
 
 - ## Tìm kiếm sách theo mã
 
-![Tìm kiếm](images/TN3/Tim-kiem.1.png)
+![Tìm kiếm](images/TN3/Tim-kiem.1.jpg)
 
  ## Tìm kiếm sách theo tên sách
 
-![Tìm kiếm](images/TN3/Tim-kiem.2.png)
+![Tìm kiếm](images/TN3/Tim-kiem.2.jpg)
 
  ## Tìm kiếm sách theo tên tác giả
 
-![Tìm kiếm](images/TN3/Tim-kiem.3.png)
+![Tìm kiếm](images/TN3/Tim-kiem.3.jpg)
 
 - ## Tìm kiếm sách không hợp lệ
 
-![Tìm kiếm](images/TN3/Tim-kiem.4.png)
+![Tìm kiếm](images/TN3/Tim-kiem.4.jpg)
 
 ## Xác nhận xóa 
 
-![Xóa](images/TN3/Xoa.png)
+![Xóa](images/TN3/Xoa.jpg)
 
 ### 7. Kết quả và cải tiến sau kiểm thử
 
@@ -320,15 +320,15 @@ Kết quả: Các chức năng chính đã được kiểm tra thành công trê
 
 ## Trước cải tiến của giao diện trên đt và ô tìm kiếm 
 
-![Trước cải tiến](images/Truoc-cai-tien.1.png)
+![Trước cải tiến](images/Truoc-cai-tien.1.jpg)
 
-![Trước cải tiến](images/Truoc-cai-tien.2.png)
+![Trước cải tiến](images/Truoc-cai-tien.2.jpg)
 
 ## Sau cải tiến của giao diện trên đt và ô tìm kiếm 
 
-![Sau cải tiến](images/Sau-cai-tien.1.png)
+![Sau cải tiến](images/Sau-cai-tien.1.jpg)
 
-![Sau cải tiến](images/Sau-cai-tien.2.png)
+![Sau cải tiến](images/Sau-cai-tien.2.jpg)
 
 ## PHẦN II. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOST (RENDER)
 
