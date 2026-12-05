@@ -407,7 +407,7 @@ Render Free có thể tự động tạm dừng dịch vụ khi không có hoạ
 
 ---
 
-## 4. Kết luận
+## Kết luận
 
 Thông qua bài tập này, em đã thực hành xây dựng ứng dụng quản lý sách bằng Express.js theo mô hình MVC, sử dụng Pug để xây dựng giao diện, triển khai các chức năng CRUD, tìm kiếm, kiểm tra dữ liệu, middleware ghi nhật ký và xử lý lỗi.
 
