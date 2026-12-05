@@ -1,0 +1,25 @@
+
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title= title || "Quản Lý Thư Viện"
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        header.header
+            .container
+                h1 QUẢN LÝ THƯ VIỆN
+                p Hệ thống quản lý thông tin sách
+
+        nav.navbar
+            .container
+                a(href="/books") Trang chủ
+                a(href="/books/new") Thêm sách
+
+        main.container
+            block content
+
+        footer.footer
+            .container
+                p © 2026 - Ứng dụng quản lý sách | Express MVC

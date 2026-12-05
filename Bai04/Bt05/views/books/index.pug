@@ -1,0 +1,62 @@
+
+extends ../layouts/main
+
+block content
+    .page-heading
+        div
+            h2 Danh sách sách
+            p Quản lý thông tin các đầu sách trong thư viện
+        a.btn.btn-primary(href="/books/new") + Thêm sách mới
+
+    form.search-form(action="/books", method="GET")
+        input(
+            type="text",
+            name="q",
+            placeholder="Nhập tên sách, mã sách hoặc tác giả...",
+            value=keyword || ""
+        )
+        button.btn.btn-search(type="submit") Tìm kiếm
+        a.btn.btn-secondary(href="/books") Làm mới
+
+
+
+    if books.length > 0
+        .table-wrapper
+            table
+                thead
+                    tr
+                        th STT
+                        th Mã sách
+                        th Tên sách
+                        th Tác giả
+                        th Thể loại
+                        th Năm XB
+                        th Số lượng
+                        th Thao tác
+                tbody
+                    each book, index in books
+                        tr
+                            td= index + 1
+                            td= book.code
+                            td= book.name
+                            td= book.author
+                            td= book.genre
+                            td= book.year
+                            td= book.quantity
+                            td.actions
+                                a.btn.btn-detail(href=`/books/${book.id}`) Xem
+                                a.btn.btn-edit(href=`/books/${book.id}/edit`) Sửa
+                                form(
+                                    action=`/books/${book.id}/delete`,
+                                    method="POST",
+                                    onsubmit="return confirm('Bạn có chắc chắn muốn xóa sách này?')"
+                                )
+                                    button.btn.btn-delete(type="submit") Xóa
+    else
+        .empty-state
+            h3 Không tìm thấy sách
+            p Vui lòng thử lại với từ khóa khác hoặc thêm sách mới.
+
+    .total-books
+        | Tổng số sách: 
+        strong= books.length

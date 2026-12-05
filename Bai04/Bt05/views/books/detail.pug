@@ -1,0 +1,42 @@
+
+extends ../layouts/main
+
+block content
+    .page-heading
+        div
+            h2 Chi tiết sách
+            p Thông tin đầy đủ của đầu sách
+
+    .detail-card
+        .detail-header
+            h3= book.name
+            span.book-code= book.code
+
+        .detail-content
+            .detail-item
+                span.label Mã sách
+                strong= book.code
+
+            .detail-item
+                span.label Tên sách
+                strong= book.name
+
+            .detail-item
+                span.label Tác giả
+                strong= book.author
+
+            .detail-item
+                span.label Thể loại
+                strong= book.genre
+
+            .detail-item
+                span.label Năm xuất bản
+                strong= book.year
+
+            .detail-item
+                span.label Số lượng
+                strong= book.quantity
+
+        .detail-actions
+            a.btn.btn-edit(href=`/books/${book.id}/edit`) Chỉnh sửa
+            a.btn.btn-secondary(href="/books") Quay lại danh sách

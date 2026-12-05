@@ -1,0 +1,8 @@
+
+extends layouts/main
+
+block content
+    .error-container
+        h2 Đã xảy ra lỗi!
+        p.error-message= message || "Có lỗi xảy ra trong quá trình xử lý."
+        a.btn.btn-primary(href="/books") Quay về trang chủ
