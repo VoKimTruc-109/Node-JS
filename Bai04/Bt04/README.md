@@ -1,279 +1,561 @@
-# BÀI 4 - BT04: ỨNG DỤNG TÍNH ĐIỂM TRUNG BÌNH
+﻿# BÃ€I 4 - BT04: á»¨NG Dá»¤NG TÃNH ÄIá»‚M TRUNG BÃŒNH
 
-## 1. Giới thiệu
 
-Xây dựng ứng dụng tính điểm trung bình học tập bằng **Node.js, Express Framework và Pug Template Engine**.
 
-Ứng dụng cho phép người dùng nhập họ tên, điểm thường xuyên, điểm giữa kỳ và điểm cuối kỳ. Hệ thống tiếp nhận dữ liệu bằng phương thức POST, tính điểm trung bình theo trọng số và hiển thị kết quả xếp loại.
+## 1. Giá»›i thiá»‡u
 
-### Công nghệ sử dụng
+
+
+XÃ¢y dá»±ng á»©ng dá»¥ng tÃ­nh Ä‘iá»ƒm trung bÃ¬nh há»c táº­p báº±ng **Node.js, Express Framework vÃ  Pug Template Engine**.
+
+
+
+á»¨ng dá»¥ng cho phÃ©p ngÆ°á»i dÃ¹ng nháº­p há» tÃªn, Ä‘iá»ƒm thÆ°á»ng xuyÃªn, Ä‘iá»ƒm giá»¯a ká»³ vÃ  Ä‘iá»ƒm cuá»‘i ká»³. Há»‡ thá»‘ng tiáº¿p nháº­n dá»¯ liá»‡u báº±ng phÆ°Æ¡ng thá»©c POST, tÃ­nh Ä‘iá»ƒm trung bÃ¬nh theo trá»ng sá»‘ vÃ  hiá»ƒn thá»‹ káº¿t quáº£ xáº¿p loáº¡i.
+
+
+
+### CÃ´ng nghá»‡ sá»­ dá»¥ng
+
+
 
 - Node.js
+
 - Express Framework
+
 - Pug Template Engine
+
 - HTML, CSS
+
 - Render (Free Hosting)
-- Git và GitHub
 
-### Công thức tính điểm
+- Git vÃ  GitHub
 
-Điểm trung bình được tính theo công thức:
+
+
+### CÃ´ng thá»©c tÃ­nh Ä‘iá»ƒm
+
+
+
+Äiá»ƒm trung bÃ¬nh Ä‘Æ°á»£c tÃ­nh theo cÃ´ng thá»©c:
+
+
 
 ```javascript
+
 const average = tx * 0.2 + gk * 0.3 + ck * 0.5;
+
 ```
 
-Trong đó:
 
-- Điểm thường xuyên: 20%.
-- Điểm giữa kỳ: 30%.
-- Điểm cuối kỳ: 50%.
+
+Trong Ä‘Ã³:
+
+
+
+- Äiá»ƒm thÆ°á»ng xuyÃªn: 20%.
+
+- Äiá»ƒm giá»¯a ká»³: 30%.
+
+- Äiá»ƒm cuá»‘i ká»³: 50%.
+
+
 
 ---
 
-# PHẦN 1. THỰC HIỆN VÀ KIỂM TRA TRÊN MÁY CÁ NHÂN (LOCALHOST)
 
-## 1.1. Cấu trúc thư mục dự án
+
+# PHáº¦N 1. THá»°C HIá»†N VÃ€ KIá»‚M TRA TRÃŠN MÃY CÃ NHÃ‚N (LOCALHOST)
+
+
+
+## 1.1. Cáº¥u trÃºc thÆ° má»¥c dá»± Ã¡n
+
+
 
 ```text
+
 Bt04/
-│
-├── app.js
-├── package.json
-├── package-lock.json
-│
-├── public/
-│   └── style.css
-│
-├── views/
-│   ├── index.pug
-│   └── result.pug
-│
-└── README.md
+
+â”‚
+
+â”œâ”€â”€ app.js
+
+â”œâ”€â”€ package.json
+
+â”œâ”€â”€ package-lock.json
+
+â”‚
+
+â”œâ”€â”€ public/
+
+â”‚   â””â”€â”€ style.css
+
+â”‚
+
+â”œâ”€â”€ views/
+
+â”‚   â”œâ”€â”€ index.pug
+
+â”‚   â””â”€â”€ result.pug
+
+â”‚
+
+â””â”€â”€ README.md
+
 ```
 
-## 1.2. Các lệnh thực hiện
 
-**Bước 1: Mở thư mục dự án bằng PowerShell**
+
+## 1.2. CÃ¡c lá»‡nh thá»±c hiá»‡n
+
+
+
+**BÆ°á»›c 1: Má»Ÿ thÆ° má»¥c dá»± Ã¡n báº±ng PowerShell**
+
+
 
 ```powershell
-cd "D:\vkt\CD-CNTT18A\Node-JS\Bai04\Bt04"
+
+cd "D:\\vkt\\CD-CNTT18A\\Node-JS\\Bai04\\Bt04"
+
 ```
 
-**Bước 2: Cài đặt các thư viện cần thiết**
+
+
+**BÆ°á»›c 2: CÃ i Ä‘áº·t cÃ¡c thÆ° viá»‡n cáº§n thiáº¿t**
+
+
 
 ```powershell
+
 npm install
+
 ```
 
-**Bước 3: Khởi chạy ứng dụng**
+
+
+**BÆ°á»›c 3: Khá»Ÿi cháº¡y á»©ng dá»¥ng**
+
+
 
 ```powershell
+
 npm start
+
 ```
 
-Nếu sử dụng lệnh chạy trực tiếp:
+
+
+Náº¿u sá»­ dá»¥ng lá»‡nh cháº¡y trá»±c tiáº¿p:
+
+
 
 ```powershell
+
 node app.js
+
 ```
 
-**Bước 4: Truy cập ứng dụng trên trình duyệt**
+
+
+**BÆ°á»›c 4: Truy cáº­p á»©ng dá»¥ng trÃªn trÃ¬nh duyá»‡t**
+
+
 
 http://localhost:3000
 
-## 1.3. Kiểm tra giao diện nhập điểm
 
-Người dùng nhập các thông tin:
 
-- Họ và tên.
-- Điểm thường xuyên.
-- Điểm giữa kỳ.
-- Điểm cuối kỳ.
+## 1.3. Kiá»ƒm tra giao diá»‡n nháº­p Ä‘iá»ƒm
 
-Sau khi nhập đầy đủ thông tin, nhấn nút tính điểm để gửi dữ liệu đến máy chủ bằng phương thức POST.
 
-![Giao diện nhập điểm](images/Nhap-diem.png)
 
-## 1.4. Kiểm tra kết quả tính điểm
+NgÆ°á»i dÃ¹ng nháº­p cÃ¡c thÃ´ng tin:
 
-Thử nghiệm với dữ liệu:
 
-| Nội dung | Điểm |
+
+- Há» vÃ  tÃªn.
+
+- Äiá»ƒm thÆ°á»ng xuyÃªn.
+
+- Äiá»ƒm giá»¯a ká»³.
+
+- Äiá»ƒm cuá»‘i ká»³.
+
+
+
+Sau khi nháº­p Ä‘áº§y Ä‘á»§ thÃ´ng tin, nháº¥n nÃºt tÃ­nh Ä‘iá»ƒm Ä‘á»ƒ gá»­i dá»¯ liá»‡u Ä‘áº¿n mÃ¡y chá»§ báº±ng phÆ°Æ¡ng thá»©c POST.
+
+
+
+![Giao diá»‡n nháº­p Ä‘iá»ƒm](images/Nhap-diem.png)
+
+
+
+## 1.4. Kiá»ƒm tra káº¿t quáº£ tÃ­nh Ä‘iá»ƒm
+
+
+
+Thá»­ nghiá»‡m vá»›i dá»¯ liá»‡u:
+
+
+
+| Ná»™i dung | Äiá»ƒm |
+
 |---|---:|
-| Điểm thường xuyên | 6 |
-| Điểm giữa kỳ | 7 |
-| Điểm cuối kỳ | 8 |
 
-Kết quả tính toán:
+| Äiá»ƒm thÆ°á»ng xuyÃªn | 6 |
+
+| Äiá»ƒm giá»¯a ká»³ | 7 |
+
+| Äiá»ƒm cuá»‘i ká»³ | 8 |
+
+
+
+Káº¿t quáº£ tÃ­nh toÃ¡n:
+
+
 
 ```text
-Điểm trung bình = 6 × 20% + 7 × 30% + 8 × 50%
-                = 7.3
+
+Äiá»ƒm trung bÃ¬nh = 6 Ã— 20% + 7 Ã— 30% + 8 Ã— 50%
+
+&#x20;               = 7.3
+
 ```
 
-Kết quả hiển thị:
 
-- Họ tên: Theo thông tin đã nhập.
-- Điểm trung bình: 7.3.
-- Xếp loại: Khá.
 
-![Kết quả tính điểm](images/KQ-DTB.png)
+Káº¿t quáº£ hiá»ƒn thá»‹:
 
-## 1.5. Kiểm tra dữ liệu đầu vào
 
-Ứng dụng kiểm tra dữ liệu trước khi tính điểm:
 
-- Không cho phép bỏ trống họ tên.
-- Không cho phép bỏ trống các trường điểm.
-- Điểm phải là số hợp lệ.
-- Điểm phải nằm trong khoảng từ 0 đến 10.
+- Há» tÃªn: Theo thÃ´ng tin Ä‘Ã£ nháº­p.
 
-Một số trường hợp kiểm tra:
+- Äiá»ƒm trung bÃ¬nh: 7.3.
 
-**Trường hợp 1: Để trống họ tên**
+- Xáº¿p loáº¡i: KhÃ¡.
 
-![Kiểm tra dữ liệu trống](images/Kiem-tra-du-lieu-dau-vao.1.png)
 
-**Trường hợp 2: Nhập điểm không hợp lệ, lớn hơn 10**
 
-![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.2.png)
+![Káº¿t quáº£ tÃ­nh Ä‘iá»ƒm](images/KQ-DTB.png)
 
-**Trường hợp 3: Nhập điểm không hợp lệ, nhỏ hơn 0**
 
-![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.3.png)
 
-**Trường hợp 4: Để trống thông tin điểm**
+## 1.5. Kiá»ƒm tra dá»¯ liá»‡u Ä‘áº§u vÃ o
 
-![Kiểm tra dữ liệu trống](images/Kiem-tra-du-lieu-dau-vao.4.png)
 
-## 1.6. Xử lý lỗi bằng Middleware
 
-Ứng dụng sử dụng Middleware để xử lý các trường hợp lỗi.
+á»¨ng dá»¥ng kiá»ƒm tra dá»¯ liá»‡u trÆ°á»›c khi tÃ­nh Ä‘iá»ƒm:
 
-**Middleware 404:** Xử lý khi người dùng truy cập đường dẫn không tồn tại.
 
-**Middleware 500:** Xử lý lỗi phát sinh trong quá trình xử lý trên máy chủ.
 
-![Middleware xử lý lỗi 404 và 500](images/Middleware-xu-ly-loi.png)
+- KhÃ´ng cho phÃ©p bá» trá»‘ng há» tÃªn.
 
-**Kiểm tra lỗi 404**
+- KhÃ´ng cho phÃ©p bá» trá»‘ng cÃ¡c trÆ°á»ng Ä‘iá»ƒm.
 
-Truy cập đường dẫn không tồn tại:  http://localhost:3000/abcxyz
+- Äiá»ƒm pháº£i lÃ  sá»‘ há»£p lá»‡.
 
-Hệ thống hiển thị thông báo không tìm thấy trang.
+- Äiá»ƒm pháº£i náº±m trong khoáº£ng tá»« 0 Ä‘áº¿n 10.
 
-![Kiểm tra lỗi 404](images/Trang-loi-404.png)
 
-**Kiểm tra lỗi 500**
 
-Sử dụng route kiểm tra lỗi tạm thời để kích hoạt Middleware 500. Sau khi kiểm tra thành công, route thử nghiệm đã được xóa khỏi ứng dụng.
+Má»™t sá»‘ trÆ°á»ng há»£p kiá»ƒm tra:
 
-![Kiểm tra lỗi 500](images/Trang-loi-500.png)
+
+
+**TrÆ°á»ng há»£p 1: Äá»ƒ trá»‘ng há» tÃªn**
+
+
+
+![Kiá»ƒm tra dá»¯ liá»‡u trá»‘ng](images/Kiem-tra-du-lieu-dau-vao.1.png)
+
+
+
+**TrÆ°á»ng há»£p 2: Nháº­p Ä‘iá»ƒm khÃ´ng há»£p lá»‡, lá»›n hÆ¡n 10**
+
+
+
+![Kiá»ƒm tra Ä‘iá»ƒm khÃ´ng há»£p lá»‡](images/Kiem-tra-du-lieu-dau-vao.2.png)
+
+
+
+**TrÆ°á»ng há»£p 3: Nháº­p Ä‘iá»ƒm khÃ´ng há»£p lá»‡, nhá» hÆ¡n 0**
+
+
+
+![Kiá»ƒm tra Ä‘iá»ƒm khÃ´ng há»£p lá»‡](images/Kiem-tra-du-lieu-dau-vao.3.png)
+
+
+
+**TrÆ°á»ng há»£p 4: Äá»ƒ trá»‘ng thÃ´ng tin Ä‘iá»ƒm**
+
+
+
+![Kiá»ƒm tra dá»¯ liá»‡u trá»‘ng](images/Kiem-tra-du-lieu-dau-vao.4.png)
+
+
+
+## 1.6. Xá»­ lÃ½ lá»—i báº±ng Middleware
+
+
+
+á»¨ng dá»¥ng sá»­ dá»¥ng Middleware Ä‘á»ƒ xá»­ lÃ½ cÃ¡c trÆ°á»ng há»£p lá»—i.
+
+
+
+**Middleware 404:** Xá»­ lÃ½ khi ngÆ°á»i dÃ¹ng truy cáº­p Ä‘Æ°á»ng dáº«n khÃ´ng tá»“n táº¡i.
+
+
+
+**Middleware 500:** Xá»­ lÃ½ lá»—i phÃ¡t sinh trong quÃ¡ trÃ¬nh xá»­ lÃ½ trÃªn mÃ¡y chá»§.
+
+
+
+![Middleware xá»­ lÃ½ lá»—i 404 vÃ  500](images/Middleware-xu-ly-loi.png)
+
+
+
+**Kiá»ƒm tra lá»—i 404**
+
+
+
+Truy cáº­p Ä‘Æ°á»ng dáº«n khÃ´ng tá»“n táº¡i:  http://localhost:3000/abcxyz
+
+
+
+Há»‡ thá»‘ng hiá»ƒn thá»‹ thÃ´ng bÃ¡o khÃ´ng tÃ¬m tháº¥y trang.
+
+
+
+![Kiá»ƒm tra lá»—i 404](images/Trang-loi-404.png)
+
+
+
+**Kiá»ƒm tra lá»—i 500**
+
+
+
+Sá»­ dá»¥ng route kiá»ƒm tra lá»—i táº¡m thá»i Ä‘á»ƒ kÃ­ch hoáº¡t Middleware 500. Sau khi kiá»ƒm tra thÃ nh cÃ´ng, route thá»­ nghiá»‡m Ä‘Ã£ Ä‘Æ°á»£c xÃ³a khá»i á»©ng dá»¥ng.
+
+
+
+![Kiá»ƒm tra lá»—i 500](images/Trang-loi-500.png)
+
+
 
 ---
 
-# PHẦN 2. TRIỂN KHAI ỨNG DỤNG TRÊN FREE HOSTING (RENDER)
 
-## 2.1. Đưa mã nguồn lên GitHub
 
-Sử dụng Git để quản lý và đưa mã nguồn dự án lên GitHub.
+# PHáº¦N 2. TRIá»‚N KHAI á»¨NG Dá»¤NG TRÃŠN FREE HOSTING (RENDER)
 
-Các lệnh thực hiện:
+
+
+## 2.1. ÄÆ°a mÃ£ nguá»“n lÃªn GitHub
+
+
+
+Sá»­ dá»¥ng Git Ä‘á»ƒ quáº£n lÃ½ vÃ  Ä‘Æ°a mÃ£ nguá»“n dá»± Ã¡n lÃªn GitHub.
+
+
+
+CÃ¡c lá»‡nh thá»±c hiá»‡n:
+
+
 
 ```powershell
+
 git add .
+
 git commit -m "Complete Bt04 Express grade calculator"
+
 git push origin main
+
 ```
+
+
 
 Repository GitHub:  https://github.com/VoKimTruc-109/Node-JS/tree/main/Bai04/Bt04
 
-## 2.2. Tạo Web Service trên Render
 
-Truy cập trang web:  https://render.com
 
-Các bước triển khai:
+## 2.2. Táº¡o Web Service trÃªn Render
 
-1. Đăng nhập Render bằng tài khoản GitHub.
-2. Chọn **New + → Web Service**.
-3. Kết nối repository `VoKimTruc-109/Node-JS`.
-4. Chọn nhánh triển khai `main`.
-5. Cấu hình thông tin dịch vụ như sau:
 
-| Thuộc tính | Giá trị |
+
+Truy cáº­p trang web:  https://render.com
+
+
+
+CÃ¡c bÆ°á»›c triá»ƒn khai:
+
+
+
+1\. ÄÄƒng nháº­p Render báº±ng tÃ i khoáº£n GitHub.
+
+2\. Chá»n **New + â†’ Web Service**.
+
+3\. Káº¿t ná»‘i repository `VoKimTruc-109/Node-JS`.
+
+4\. Chá»n nhÃ¡nh triá»ƒn khai `main`.
+
+5\. Cáº¥u hÃ¬nh thÃ´ng tin dá»‹ch vá»¥ nhÆ° sau:
+
+
+
+| Thuá»™c tÃ­nh | GiÃ¡ trá»‹ |
+
 |---|---|
+
 | Name | Bt04 |
+
 | Language | Node |
+
 | Branch | main |
+
 | Root Directory | Bai04/Bt04 |
+
 | Build Command | npm install |
+
 | Start Command | node app.js |
+
 | Instance Type | Free |
 
-6. Chọn gói Free và nhấn **Deploy Web Service**.
-7. Chờ Render cài đặt thư viện và khởi chạy ứng dụng.
 
-## Triển khai Render thành công
+
+6\. Chá»n gÃ³i Free vÃ  nháº¥n **Deploy Web Service**.
+
+7\. Chá» Render cÃ i Ä‘áº·t thÆ° viá»‡n vÃ  khá»Ÿi cháº¡y á»©ng dá»¥ng.
+
+
+
+## Triá»ƒn khai Render thÃ nh cÃ´ng
+
+
 
 ![Render](images/tao-Render-thanh-cong.png)
 
-## 2.3. Kiểm tra quá trình triển khai
 
-Sau khi triển khai, kiểm tra Logs để xác nhận ứng dụng khởi chạy thành công.
 
-Render hiển thị trạng thái dịch vụ hoạt động (**Live**) khi quá trình triển khai hoàn tất.
+## 2.3. Kiá»ƒm tra quÃ¡ trÃ¬nh triá»ƒn khai
+
+
+
+Sau khi triá»ƒn khai, kiá»ƒm tra Logs Ä‘á»ƒ xÃ¡c nháº­n á»©ng dá»¥ng khá»Ÿi cháº¡y thÃ nh cÃ´ng.
+
+
+
+Render hiá»ƒn thá»‹ tráº¡ng thÃ¡i dá»‹ch vá»¥ hoáº¡t Ä‘á»™ng (**Live**) khi quÃ¡ trÃ¬nh triá»ƒn khai hoÃ n táº¥t.
+
+
 
 ![Render Logs](images/Render-Logs.png)
 
-## 2.4. Kiểm tra ứng dụng trên Render
 
-**Đường link ứng dụng đã triển khai thành công:**
+
+## 2.4. Kiá»ƒm tra á»©ng dá»¥ng trÃªn Render
+
+
+
+**ÄÆ°á»ng link á»©ng dá»¥ng Ä‘Ã£ triá»ƒn khai thÃ nh cÃ´ng:**
+
+
 
 https://bt04-vpe7.onrender.com
 
-Giao diện nhập điểm trên Render:
 
-![Giao diện nhập điểm trên Render](images/Nhap-diem-tren-Render.png)
 
-Kết quả tính điểm trên Render:
+Giao diá»‡n nháº­p Ä‘iá»ƒm trÃªn Render:
 
-![Kết quả tính điểm trên Render](images/KQ-DTB-tren-Render.png)
 
-## 2.5. Cập nhật ứng dụng thông qua GitHub
 
-Để kiểm tra khả năng tự động triển khai, cập nhật nội dung trang kết quả với thông tin phiên bản:
+![Giao diá»‡n nháº­p Ä‘iá»ƒm trÃªn Render](images/Nhap-diem-tren-Render.png)
+
+
+
+Káº¿t quáº£ tÃ­nh Ä‘iá»ƒm trÃªn Render:
+
+
+
+![Káº¿t quáº£ tÃ­nh Ä‘iá»ƒm trÃªn Render](images/KQ-DTB-tren-Render.png)
+
+
+
+## 2.5. Cáº­p nháº­t á»©ng dá»¥ng thÃ´ng qua GitHub
+
+
+
+Äá»ƒ kiá»ƒm tra kháº£ nÄƒng tá»± Ä‘á»™ng triá»ƒn khai, cáº­p nháº­t ná»™i dung trang káº¿t quáº£ vá»›i thÃ´ng tin phiÃªn báº£n:
+
+
 
 ```text
-Phiên bản 1.1 - Cập nhật ứng dụng
+
+PhiÃªn báº£n 1.1 - Cáº­p nháº­t á»©ng dá»¥ng
+
 ```
 
-Sau đó thực hiện:
+
+
+Sau Ä‘Ã³ thá»±c hiá»‡n:
+
+
 
 ```powershell
+
 git add .
+
 git commit -m "Update Bt04 result page version 1.1"
+
 git push origin main
+
 ```
 
-Render tự động nhận thay đổi từ GitHub và triển khai phiên bản mới.
 
-![Render tự động triển khai phiên bản cập nhật](images/Render-Events.png)
 
-Sau khi triển khai hoàn tất, truy cập lại ứng dụng để kiểm tra nội dung phiên bản mới.
+Render tá»± Ä‘á»™ng nháº­n thay Ä‘á»•i tá»« GitHub vÃ  triá»ƒn khai phiÃªn báº£n má»›i.
+
+
+
+![Render tá»± Ä‘á»™ng triá»ƒn khai phiÃªn báº£n cáº­p nháº­t](images/Render-Events.png)
+
+
+
+Sau khi triá»ƒn khai hoÃ n táº¥t, truy cáº­p láº¡i á»©ng dá»¥ng Ä‘á»ƒ kiá»ƒm tra ná»™i dung phiÃªn báº£n má»›i.
+
+
 
 ---
 
-# 3. KẾT LUẬN
 
-Các chức năng đã thực hiện:
 
-- Xây dựng giao diện nhập thông tin bằng Pug.
-- Tiếp nhận dữ liệu bằng phương thức POST.
-- Tính điểm trung bình theo trọng số 20%, 30%, 50%.
-- Hiển thị điểm trung bình và xếp loại.
-- Kiểm tra dữ liệu đầu vào.
-- Xử lý lỗi 404 và 500 bằng Middleware.
-- Đưa mã nguồn lên GitHub.
-- Triển khai ứng dụng thành công trên Render với gói Free.
-- Kiểm tra cập nhật ứng dụng tự động thông qua GitHub.
+# 3. Káº¾T LUáº¬N
+
+
+
+CÃ¡c chá»©c nÄƒng Ä‘Ã£ thá»±c hiá»‡n:
+
+
+
+- XÃ¢y dá»±ng giao diá»‡n nháº­p thÃ´ng tin báº±ng Pug.
+
+- Tiáº¿p nháº­n dá»¯ liá»‡u báº±ng phÆ°Æ¡ng thá»©c POST.
+
+- TÃ­nh Ä‘iá»ƒm trung bÃ¬nh theo trá»ng sá»‘ 20%, 30%, 50%.
+
+- Hiá»ƒn thá»‹ Ä‘iá»ƒm trung bÃ¬nh vÃ  xáº¿p loáº¡i.
+
+- Kiá»ƒm tra dá»¯ liá»‡u Ä‘áº§u vÃ o.
+
+- Xá»­ lÃ½ lá»—i 404 vÃ  500 báº±ng Middleware.
+
+- ÄÆ°a mÃ£ nguá»“n lÃªn GitHub.
+
+- Triá»ƒn khai á»©ng dá»¥ng thÃ nh cÃ´ng trÃªn Render vá»›i gÃ³i Free.
+
+- Kiá»ƒm tra cáº­p nháº­t á»©ng dá»¥ng tá»± Ä‘á»™ng thÃ´ng qua GitHub.
+
+
+
+
