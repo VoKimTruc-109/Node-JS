@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #263445;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+.header {
+    text-align: center;
+    background: #2563a6;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 12px 12px 0 0;
+}
+
+.header h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.form-card,
+.result-card {
+    background: white;
+    padding: 30px;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2,
+.result-card h2 {
+    margin-bottom: 22px;
+    color: #2563a6;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563a6;
+}
+
+button,
+.back-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #2563a6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+.back-button:hover {
+    background: #174879;
+}
+
+.formula {
+    margin-top: 25px;
+    padding: 15px;
+    background: #edf5ff;
+    border-radius: 6px;
+    line-height: 1.8;
+}
+
+.formula h3 {
+    color: #2563a6;
+    margin-bottom: 5px;
+}
+
+.error {
+    background: #ffe5e5;
+    color: #b42318;
+    padding: 14px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.student-name {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.student-name strong {
+    margin-left: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+th,
+td {
+    border: 1px solid #dce3eb;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #edf5ff;
+    color: #2563a6;
+}
+
+.average,
+.classification {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #edf5ff;
+    border-radius: 8px;
+}
+
+.average h1 {
+    font-size: 42px;
+    color: #2563a6;
+    margin-top: 10px;
+}
+
+.classification h2 {
+    margin: 10px 0 0;
+    color: #16804a;
+}
+
+.back-button {
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    color: #778394;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .form-card,
+    .result-card {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+        font-size: 13px;
+    }
+}

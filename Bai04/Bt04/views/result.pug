@@ -1,0 +1,60 @@
+
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title= title
+        link(rel="stylesheet", href="/style.css")
+
+    body
+        .container
+            .header
+                h1 📊 KẾT QUẢ HỌC TẬP
+                p Thông tin và xếp loại học lực
+
+            .result-card
+                if error
+                    .error
+                        h2 Có lỗi xảy ra!
+                        p= error
+
+                else
+                    h2 Kết quả của sinh viên
+
+                    .student-name
+                        | Họ và tên:
+                        strong= fullName
+
+                    table
+                        thead
+                            tr
+                                th Môn điểm
+                                th Điểm số
+                                th Trọng số
+                        tbody
+                            tr
+                                td Điểm thường xuyên
+                                td= tx
+                                td 20%
+                            tr
+                                td Điểm giữa kỳ
+                                td= gk
+                                td 30%
+                            tr
+                                td Điểm cuối kỳ
+                                td= ck
+                                td 50%
+
+                    .average
+                        p Điểm trung bình
+                        h1= average
+
+                    .classification
+                        p Xếp loại học lực
+                        h2= classification
+
+                a.back-button(href="/") ← Quay lại trang nhập điểm
+
+            footer
+                p © 2026 - Ứng dụng tính điểm trung bình

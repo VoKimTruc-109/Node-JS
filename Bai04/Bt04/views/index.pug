@@ -1,0 +1,80 @@
+
+doctype html
+html(lang="vi")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title= title
+        link(rel="stylesheet", href="/style.css")
+
+    body
+        .container
+            .header
+                h1 📚 TÍNH ĐIỂM TRUNG BÌNH
+                p Ứng dụng quản lý kết quả học tập
+
+            .form-card
+                h2 Nhập thông tin sinh viên
+
+                if error
+                    .error= error
+
+                form(action="/calculate", method="POST")
+                    .form-group
+                        label(for="fullName") Họ và tên
+                        input(
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Nhập họ và tên sinh viên"
+                            value=fullName || ""
+                            required
+                        )
+
+                    .form-group
+                        label(for="regularScore") Điểm thường xuyên (20%)
+                        input(
+                            type="number"
+                            id="regularScore"
+                            name="regularScore"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhập điểm thường xuyên"
+                            required
+                        )
+
+                    .form-group
+                        label(for="midtermScore") Điểm giữa kỳ (30%)
+                        input(
+                            type="number"
+                            id="midtermScore"
+                            name="midtermScore"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhập điểm giữa kỳ"
+                            required
+                        )
+
+                    .form-group
+                        label(for="finalScore") Điểm cuối kỳ (50%)
+                        input(
+                            type="number"
+                            id="finalScore"
+                            name="finalScore"
+                            min="0"
+                            max="10"
+                            step="0.1"
+                            placeholder="Nhập điểm cuối kỳ"
+                            required
+                        )
+
+                    button(type="submit") TÍNH ĐIỂM TRUNG BÌNH
+
+                .formula
+                    h3 Công thức tính điểm
+                    p ĐTB = Điểm TX × 20% + Điểm GK × 30% + Điểm CK × 50%
+
+            footer
+                p © 2026 - Ứng dụng tính điểm trung bình
