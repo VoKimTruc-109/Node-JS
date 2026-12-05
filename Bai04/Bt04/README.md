@@ -135,11 +135,11 @@ Một số trường hợp kiểm tra:
 
 ![Kiểm tra dữ liệu trống](images/Kiem-tra-du-lieu-dau-vao.1.png)
 
-**Trường hợp 2: Nhập điểm không hợp lệ, nhỏ hơn hoặc bằng 10**
+**Trường hợp 2: Nhập điểm không hợp lệ, lớn hơn 10**
 
 ![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.2.png)
 
-**Trường hợp 3: Nhập điểm không hợp lệ, lớn hơn hoặc bằng 0**
+**Trường hợp 3: Nhập điểm không hợp lệ, nhỏ hơn 0**
 
 ![Kiểm tra điểm không hợp lệ](images/Kiem-tra-du-lieu-dau-vao.3.png)
 
