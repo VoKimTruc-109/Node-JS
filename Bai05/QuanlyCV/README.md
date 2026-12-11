@@ -122,17 +122,17 @@ node app.js
 
 - Lệnh chạy chương trình
 
-![Lệnh chạy chương trình](QuanlyCV/images/Lenh-chay-chuong-trinh.png)
+![Lệnh chạy chương trình](images/Lenh-chay-chuong-trinh.png)
 
 - Server chạy trên localhost
 
-![Server chạy trên localhost](QuanlyCV/images/server-chay-tren-localhost.png)
+![Server chạy trên localhost](Qimages/server-chay-tren-localhost.png)
 
 ### Bước 5. Kiểm tra cơ sở dữ liệu MongoDB
 
 Cơ sở dữ liệu sử dụng tên `QuanlyCV`, collection lưu trữ công việc là `tasks`.
 
-![MongoDB](QuanlyCV/images/MongoDB.png)
+![MongoDB](images/MongoDB.png)
 
 ## 6. Kiểm thử API trên localhost bằng Postman
 
@@ -148,7 +148,7 @@ http://localhost:3000/api/tasks
 - URL: `http://localhost:3000/api/tasks`
 - Kết quả mong đợi: HTTP 200 OK.
 
-![GET lấy danh sách công việc](QuanlyCV/images/TT200-lay-dsach-cv.png)
+![GET lấy danh sách công việc](images/TT200-lay-dsach-cv.png)
 
 ### 6.2. Kiểm thử POST – Thêm công việc
 
@@ -170,7 +170,7 @@ Dữ liệu kiểm thử:
 
 - Kết quả mong đợi: HTTP 201 Created.
 
-![POST thêm công việc](QuanlyCV/images/TT201-them-cv.png)
+![POST thêm công việc](images/TT201-them-cv.png)
 
 ### 6.3. Kiểm thử GET – Xem chi tiết công việc
 
@@ -178,7 +178,7 @@ Dữ liệu kiểm thử:
 - URL: `http://localhost:3000/api/tasks/:id`
 - Kết quả mong đợi: HTTP 200 OK.
 
-![GET xem chi tiết công việc](QuanlyCV/images/TT200-xem-chi-tiet-cv.png)
+![GET xem chi tiết công việc](images/TT200-xem-chi-tiet-cv.png)
 
 ### 6.4. Kiểm thử PUT – Cập nhật công việc
 
@@ -186,7 +186,7 @@ Dữ liệu kiểm thử:
 - URL: `http://localhost:3000/api/tasks/:id`
 - Kết quả mong đợi: HTTP 200 OK.
 
-![PUT cập nhật công việc](QuanlyCV/images/TT200-cap-nhat-cv.png)
+![PUT cập nhật công việc](images/TT200-cap-nhat-cv.png)
 
 ### 6.5. Kiểm thử DELETE – Xóa công việc
 
@@ -194,7 +194,7 @@ Dữ liệu kiểm thử:
 - URL: `http://localhost:3000/api/tasks/:id`
 - Kết quả mong đợi: HTTP 200 OK.
 
-![DELETE xóa công việc](QuanlyCV/images/TT200-xoa-cv.png)
+![DELETE xóa công việc](images/TT200-xoa-cv.png)
 
 ### 6.6. Kiểm thử lọc công việc
 
@@ -204,7 +204,7 @@ Dữ liệu kiểm thử:
 GET /api/tasks?status=completed
 ```
 
-![Lọc công việc theo trạng thái](QuanlyCV/images/TT200-loc-cv-DHT.png)
+![Lọc công việc theo trạng thái](images/TT200-loc-cv-DHT.png)
 
 **Lọc theo mức độ ưu tiên:**
 
@@ -212,7 +212,7 @@ GET /api/tasks?status=completed
 GET /api/tasks?priority=high
 ```
 
-![Lọc công việc theo mức độ ưu tiên](QuanlyCV/images/TT200-loc-cv-UTC.png)
+![Lọc công việc theo mức độ ưu tiên](images/TT200-loc-cv-UTC.png)
 
 ## 7. Kiểm thử các trường hợp lỗi
 
@@ -227,15 +227,15 @@ Kiểm tra các trường hợp:
 
 - ID công việc không hợp lệ.
 
-![Lỗi 400 ID không hợp lệ](QuanlyCV/images/TT400-id-cv-KHL.png)
+![Lỗi 400 ID không hợp lệ](images/TT400-id-cv-KHL.png)
 
 - Mức độ ưu tiên không hợp lệ.
 
-![Lỗi 400 mức độ ưu tiên không hợp lệ](QuanlyCV/images/TT400-muc-do-uu-tien-KHL.png)
+![Lỗi 400 mức độ ưu tiên không hợp lệ](images/TT400-muc-do-uu-tien-KHL.png)
 
 - Thiếu thông tin bắt buộc.
 
-![Lỗi 400 thiếu thông tin công việc](QuanlyCV/images/TT400-thieu-tt-cv.png)
+![Lỗi 400 thiếu thông tin công việc](images/TT400-thieu-tt-cv.png)
 
 ### 7.2. Lỗi HTTP 404 – Not Found
 
@@ -248,15 +248,15 @@ Kiểm tra trường hợp không tìm thấy công việc:
 
 - Xem chi tiết công việc không tồn tại.
 
-![Lỗi 404 không tìm thấy công việc](QuanlyCV/images/TT404-khong-tim-thay-cv.png)
+![Lỗi 404 không tìm thấy công việc](images/TT404-khong-tim-thay-cv.png)
 
 - Cập nhật công việc không tồn tại.
 
-![Lỗi 404 khi cập nhật](QuanlyCV/images/TT404-khong-tim-thay-cv-can-cap-nhat.png)
+![Lỗi 404 khi cập nhật](images/TT404-khong-tim-thay-cv-can-cap-nhat.png)
 
 - Xóa công việc không tồn tại.
 
-![Lỗi 404 khi xóa](QuanlyCV/images/TT404-khong-tim-thay-cv-can-xoa.png)
+![Lỗi 404 khi xóa](images/TT404-khong-tim-thay-cv-can-xoa.png)
 
 ### 7.3. Lỗi HTTP 500 – Internal Server Error
 
@@ -264,23 +264,23 @@ Giả lập lỗi máy chủ trong các hàm xử lý để kiểm tra khả nă
 
 - Lỗi 500 máy chủ giả lập
 
-![Lỗi 500 máy chủ giả lập](QuanlyCV/images/TT500-loi-may-chu-gia-lap.png)
+![Lỗi 500 máy chủ giả lập](images/TT500-loi-may-chu-gia-lap.png)
 
 - Lỗi 500 trong createTask
 
-![Lỗi 500 trong createTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-createTask.png)
+![Lỗi 500 trong createTask](images/TT500-loi-gia-lap-trong-ham-createTask.png)
 
 - Lỗi 500 trong getTaskById
 
-![Lỗi 500 trong getTaskById](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-getTaskById.png)
+![Lỗi 500 trong getTaskById](images/TT500-loi-gia-lap-trong-ham-getTaskById.png)
 
 - Lỗi 500 trong updateTask
 
-![Lỗi 500 trong updateTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-updateTask.png)
+![Lỗi 500 trong updateTask](images/TT500-loi-gia-lap-trong-ham-updateTask.png)
 
 - Lỗi 500 trong deleteTask
 
-![Lỗi 500 trong deleteTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-deleteTask.png)
+![Lỗi 500 trong deleteTask](images/TT500-loi-gia-lap-trong-ham-deleteTask.png)
 
 Sau khi kiểm thử, loại bỏ các đoạn mã giả lập lỗi và khôi phục chương trình hoạt động bình thường.
 
@@ -351,11 +351,11 @@ node app.js
 
 - Tạo Render thành công
 
-![Tạo Render thành công](QuanlyCV/images/Tao-Render-thanh-cong.png)
+![Tạo Render thành công](images/Tao-Render-thanh-cong.png)
 
 - Server chạy trên Render
 
-![Server chạy trên Render](QuanlyCV/images/server-chay-tren-Render.png)
+![Server chạy trên Render](images/server-chay-tren-Render.png)
 
 ## 11. Đường link ứng dụng đã triển khai
 
@@ -379,27 +379,27 @@ https://quanlycv-6tg7.onrender.com
 
 ### 12.1. Kiểm tra GET – Lấy danh sách công việc
 
-![GET lấy danh sách trên Render](QuanlyCV/images/200-Lay-dsach-lam-viec-tren-Render.png)
+![GET lấy danh sách trên Render](images/200-Lay-dsach-lam-viec-tren-Render.png)
 
 ### 12.2. Kiểm tra POST – Thêm công việc
 
-![POST thêm công việc trên Render](QuanlyCV/images/201-Themcv-tren-Render.png)
+![POST thêm công việc trên Render](images/201-Themcv-tren-Render.png)
 
 ### 12.3. Kiểm tra GET – Xem chi tiết công việc
 
-![GET chi tiết công việc trên Render](QuanlyCV/images/200-Chi-tiet-lam-viec-tren-Render.png)
+![GET chi tiết công việc trên Render](images/200-Chi-tiet-lam-viec-tren-Render.png)
 
 ### 12.4. Kiểm tra PUT – Cập nhật công việc
 
-![PUT cập nhật công việc trên Render](QuanlyCV/images/200-Cap-nhat-cv-tren-Render.png)
+![PUT cập nhật công việc trên Render](images/200-Cap-nhat-cv-tren-Render.png)
 
 ### 12.5. Kiểm tra DELETE – Xóa công việc
 
-![DELETE xóa công việc trên Render](QuanlyCV/images/200-Xoa-cv-tren-Render.png)
+![DELETE xóa công việc trên Render](images/200-Xoa-cv-tren-Render.png)
 
 ### 12.6. Kiểm tra danh sách sau khi xóa
 
-![GET kiểm tra danh sách sau khi xóa trên Render](QuanlyCV/images/200-Ktra-dsach-sau-khi-xoa-tren-Render.png)
+![GET kiểm tra danh sách sau khi xóa trên Render](images/200-Ktra-dsach-sau-khi-xoa-tren-Render.png)
 
 Kết quả kiểm thử thực tế:
 - API GET trả về danh sách công việc thành công.
