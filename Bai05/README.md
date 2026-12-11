@@ -109,18 +109,22 @@ Trong đó:
 ### Bước 4. Khởi chạy chương trình
 
 ```powershell
-npm run dev
+npm start
 ```
 
 Hoặc:
 
 ```powershell
-npm start
+node app.js
 ```
 
 **Kết quả chạy chương trình:**
 
+- Lệnh chạy chương trình
+
 ![Lệnh chạy chương trình](QuanlyCV/images/Lenh-chay-chuong-trinh.png)
+
+- Server chạy trên localhost
 
 ![Server chạy trên localhost](QuanlyCV/images/server-chay-tren-localhost.png)
 
