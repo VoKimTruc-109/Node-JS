@@ -126,7 +126,7 @@ node app.js
 
 - Server chạy trên localhost
 
-![Server chạy trên localhost](Qimages/server-chay-tren-localhost.png)
+![Server chạy trên localhost](images/server-chay-tren-localhost.png)
 
 ### Bước 5. Kiểm tra cơ sở dữ liệu MongoDB
 
