@@ -120,9 +120,9 @@ npm start
 
 **Kết quả chạy chương trình:**
 
-![Lệnh chạy chương trình](images/Lenh-chay-chuong-trinh.png)
+![Lệnh chạy chương trình](QuanlyCV/images/Lenh-chay-chuong-trinh.png)
 
-![Server chạy trên localhost](images/server-chay-tren-localhost.png)
+![Server chạy trên localhost](QuanlyCV/images/server-chay-tren-localhost.png)
 
 ### Bước 5. Kiểm tra cơ sở dữ liệu MongoDB
 
