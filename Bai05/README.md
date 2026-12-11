@@ -223,9 +223,17 @@ Kiểm tra các trường hợp:
 - Mức độ ưu tiên không hợp lệ.
 - Thiếu thông tin bắt buộc.
 
+**Hình ảnh**
+
+- ID công việc không hợp lệ.
+
 ![Lỗi 400 ID không hợp lệ](QuanlyCV/images/TT400-id-cv-KHL.png)
 
+- Mức độ ưu tiên không hợp lệ.
+
 ![Lỗi 400 mức độ ưu tiên không hợp lệ](QuanlyCV/images/TT400-muc-do-uu-tien-KHL.png)
+
+- Thiếu thông tin bắt buộc.
 
 ![Lỗi 400 thiếu thông tin công việc](QuanlyCV/images/TT400-thieu-tt-cv.png)
 
@@ -236,9 +244,17 @@ Kiểm tra trường hợp không tìm thấy công việc:
 - Cập nhật công việc không tồn tại.
 - Xóa công việc không tồn tại.
 
+**Hình ảnh**
+
+- Xem chi tiết công việc không tồn tại.
+
 ![Lỗi 404 không tìm thấy công việc](QuanlyCV/images/TT404-khong-tim-thay-cv.png)
 
+- Cập nhật công việc không tồn tại.
+
 ![Lỗi 404 khi cập nhật](QuanlyCV/images/TT404-khong-tim-thay-cv-can-cap-nhat.png)
+
+- Xóa công việc không tồn tại.
 
 ![Lỗi 404 khi xóa](QuanlyCV/images/TT404-khong-tim-thay-cv-can-xoa.png)
 
@@ -246,13 +262,23 @@ Kiểm tra trường hợp không tìm thấy công việc:
 
 Giả lập lỗi máy chủ trong các hàm xử lý để kiểm tra khả năng bắt và trả về lỗi của API.
 
+- Lỗi 500 máy chủ giả lập
+
 ![Lỗi 500 máy chủ giả lập](QuanlyCV/images/TT500-loi-may-chu-gia-lap.png)
+
+- Lỗi 500 trong createTask
 
 ![Lỗi 500 trong createTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-createTask.png)
 
+- Lỗi 500 trong getTaskById
+
 ![Lỗi 500 trong getTaskById](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-getTaskById.png)
 
+- Lỗi 500 trong updateTask
+
 ![Lỗi 500 trong updateTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-updateTask.png)
+
+- Lỗi 500 trong deleteTask
 
 ![Lỗi 500 trong deleteTask](QuanlyCV/images/TT500-loi-gia-lap-trong-ham-deleteTask.png)
 
@@ -323,7 +349,11 @@ node app.js
 
 ### Kết quả triển khai
 
+- Tạo Render thành công
+
 ![Tạo Render thành công](QuanlyCV/images/Tao-Render-thanh-cong.png)
+
+- Server chạy trên Render
 
 ![Server chạy trên Render](QuanlyCV/images/server-chay-tren-Render.png)
 
