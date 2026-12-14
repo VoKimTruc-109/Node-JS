@@ -10,7 +10,7 @@ Các hình ảnh dưới đây ghi lại quá trình cài đặt, chạy và ki�
 
 **Khởi tạo `package.json`:**
 
-![Khởi tạo package.json](EXPRESS/images/vd1-tao-tin-package.json-trong-thu-muc-express.png)
+![Khởi tạo package.json](EXPRESS/images/vd1-tao-tap-tin-package.json-trong-thu-muc-express.png)
 
 **Cài đặt Express:**
 
