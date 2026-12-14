@@ -60,7 +60,7 @@ Các hình ảnh dưới đây ghi lại quá trình cài đặt, chạy và ki�
 
 **Biểu mẫu nhập giá trị dividend và divisor:**
 
-![Biểu mẫu nhập dữ liệu](EXPRESS/images/vd5-bieu-mau-cho-phep-nhap-gtri-dividend-divisor.png)
+![Biểu mẫu nhập dữ liệu](EXPRESS/images/vd5-bieu-mau-cho-phep-nhap-gtri-dividend-va-divisor.png)
 
 **Nhập dữ liệu kiểm tra:**
 
