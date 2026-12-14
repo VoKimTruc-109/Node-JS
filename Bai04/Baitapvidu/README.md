@@ -18,7 +18,7 @@ Các hình ảnh dưới đây ghi lại quá trình cài đặt, chạy và ki�
 
 **Chạy ứng dụng Express trên máy cá nhân:**
 
-![Chạy ứng dụng Express](EXPRESS/images/vd1-chay-ung-dung-xpress.png)
+![Chạy ứng dụng Express](EXPRESS/images/vd1-chay-ung-dung-express.png)
 
 **Kết quả hiển thị:**
 
