@@ -84,7 +84,7 @@ Thực hành dự án ứng dụng máy tính sử dụng Express và mô hình 
 
 #### Phép nhân
 
-![Kết quả phép nhân](my-express-app/images/vd6-nhân.png)
+![Kết quả phép nhân](EXPRESS/my-express-app/images/vd6-nhân.png)
 
 #### Phép chia
 
