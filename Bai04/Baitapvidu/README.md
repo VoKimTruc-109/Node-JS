@@ -1,179 +1,94 @@
-1. Tạo thư mục thực hành và di chuyển vào thư mục:
-cd MyNodeJS\EXPRESS
-2. Tạo ứng dụng Express đầu tiên
-Bước 1: Khởi tạo dự án
+# BÀI 4 – XÂY DỰNG WEB VỚI EXPRESS
 
-npm init -y
+## 1. Kết quả thực hành và hình ảnh minh họa
 
-Lệnh tạo package.json, dùng để quản lý thông tin dự án và các thư viện phụ thuộc.
+### 1.1. Thư mục `Express`
 
-Bước 2: Cài đặt Express
+Các hình ảnh dưới đây ghi lại quá trình cài đặt, chạy và kiểm tra các ví dụ Express cơ bản.
 
-npm install express
+#### Ví dụ 1 – Cài đặt và chạy ứng dụng Express
 
-npm tải Express và các gói phụ thuộc vào thư mục node_modules, đồng thời cập nhật package.json và package-lock.json.
+**Khởi tạo `package.json`:**
 
-Bước 3: tạo file app.js
+![Khởi tạo package.json](EXPRESS/images/vd1-tao-tin-package.json-trong-thu-muc-express.png)
 
-Bước 4: Chạy ứng dụng
+**Cài đặt Express:**
 
-node app.js
+![Cài đặt Express](EXPRESS/images/vd1-cai-dat-express.png)
 
-Mở trình duyệt tại http://localhost:3000.
+**Chạy ứng dụng Express trên máy cá nhân:**
 
-Kết quả: Trang hiển thị dòng chữ Hello, Express!.
+![Chạy ứng dụng Express](EXPRESS/images/vd1-chay-ung-dung-xpress.png)
 
-3. Thực hành Route
+**Kết quả hiển thị:**
 
-Bước 1: tạo file express_route.js
+![Kết quả ví dụ 1](EXPRESS/images/vd1-ket-qua.png)
 
-Bước 2: Chạy ứng dụng
+#### Ví dụ 2 – Thực hành Route
 
-node express_route.js
+**Chạy ứng dụng Route:**
 
-Kiểm tra lần lượt các URL:
+![Chạy ứng dụng Express Route](EXPRESS/images/vd2-chay-ung-dung-express_route.png)
 
-http://localhost:3000/	Trang chủ
+**Kết quả tại trang chủ:**
 
-http://localhost:3000/about	Trang giới thiệu
+![Route trang chủ](EXPRESS/images/vd2-trang-chu.png)
 
-http://localhost:3000/users?name=Minh	Xin chào, Minh
+**Kết quả tại trang About:**
 
-5. Thực hành Middleware
+![Route About](EXPRESS/images/vd2-about.png)
 
-Bước 1: Tạo file express_middleware.js:
+**Kết quả khi truyền tham số name:**
 
-Bước 2: Chạy chương trình
+![Route name](EXPRESS/images/vd2-name.png)
 
-node express_middleware.js
+#### Ví dụ 3 – Thực hành Middleware
 
-6. Thực hành Template Engine
+![Ví dụ Middleware](EXPRESS/images/vd3.png)
 
-6.1. Pug
-   
-- Cài đặt:
-npm install pug
+#### Ví dụ 4 – Template Engine
 
-- Tạo file express_pug.js
+**Cài đặt thư viện:**
 
-- Chạy chương trình:
-node express_pug.js
+![Cài đặt Template Engine](EXPRESS/images/vd4-cai-dat.png)
 
-Truy cập http://localhost:3000.
+**Kết quả ví dụ Template Engine:**
 
-Kết quả: Trang hiển thị tiêu đề lớn Hello, John Doe!.
+![Kết quả Template Engine](EXPRESS/images/vd4.png)
 
-6.2. Handlebars
+#### Ví dụ 5 – Xử lý lỗi (Error Handling)
 
-Cài đặt:
-npm install express-handlebars
+**Biểu mẫu nhập giá trị dividend và divisor:**
 
-Tạo views/index.handlebars
+![Biểu mẫu nhập dữ liệu](EXPRESS/images/vd5-bieu-mau-cho-phep-nhap-gtri-dividend-divisor.png)
 
-Chạy:
-node express_handlebars.js
+**Nhập dữ liệu kiểm tra:**
 
-Truy cập http://localhost:3000
+![Nhập giá trị](EXPRESS/images/vd5-nhap-gtri.png)
 
-Kết quả là trang HTML hiển thị nội dung được truyền từ route vào template.
-Ghi chú: Đây là ví dụ cấu hình tối giản để minh họa cách render Handlebars. Tùy phiên bản express-handlebars, cú pháp cấu hình có thể khác; xem tài liệu phiên bản đã cài nếu gặp lỗi.
+**Thông báo lỗi khi nhấn Submit với dữ liệu không hợp lệ:**
 
-7. Thực hành Error Handling
+![Thông báo lỗi](EXPRESS/images/vd5-nhan-loi-khi-nhan-nut-Submit.png)
 
-Cài thư viện:
-npm install express body-parser
+### 1.2. Thư mục `my-express-app`
 
-Tạo file express_errorhandling.js.
+Thực hành dự án ứng dụng máy tính sử dụng Express và mô hình MVC. Ứng dụng cho phép nhập hai số và thực hiện bốn phép tính cơ bản.
 
-Chạy:
-node express_errorhandling.js
+#### Phép cộng
 
-Mở http://localhost:3000.
+![Kết quả phép cộng](EXPRESS/my-express-app/images/vd6-cộng.png)
 
-Bước kiểm tra 1 – Form ban đầu:
+#### Phép trừ
 
-Bước kiểm tra 2 – Nhập dữ liệu không hợp lệ: Nhập 1 ở ô Dividend và 0 ở ô Divisor, sau đó nhấn Submit.
+![Kết quả phép trừ](EXPRESS/my-express-app/images/vd6-trừ.png)
 
-Kết quả: Máy chủ trả về Invalid input với trạng thái HTTP 400.
+#### Phép nhân
 
-8. Dự án tổng hợp Express theo mô hình MVC
-8.1. Mục tiêu
-Xây dựng ứng dụng máy tính đơn giản cho phép nhập hai số và thực hiện các phép tính cộng, trừ, nhân, chia. Dự án kết hợp:
-- Express để tạo máy chủ và định tuyến.
-- Middleware để phân tích dữ liệu POST và phục vụ file tĩnh.
-- Controller để tiếp nhận yêu cầu và điều phối xử lý.
-- Model để thực hiện phép tính.
-- Pug để tạo giao diện HTML động.
-- CSS để định dạng giao diện.
-- Error handling để xử lý trường hợp dữ liệu không hợp lệ.
-8.2. Cấu trúc thư mục
-Tạo thư mục my-express-app với cấu trúc:
-my-express-app/
-├── controllers/
-│   └── calculatorController.js
-├── models/
-│   └── calculatorModel.js
-├── views/
-│   └── calculator.pug
-├── public/
-│   └── styles.css
-└── app.js
+![Kết quả phép nhân](my-express-app/images/vd6-nhân.png)
 
-8.3. Cài đặt thư viện
-Mở Terminal tại thư mục dự án và chạy:
-npm init -y
-npm install express pug body-parser express-handlebars
-Nếu chỉ triển khai ví dụ MVC dùng Pug, các gói tối thiểu là express, pug và body-parser.
-8.4. Vai trò các tập tin
-Tập tin/thư mục	Nhiệm vụ
-app.js	Khởi tạo Express, cấu hình middleware, template engine, static files và lắng nghe cổng
-controllers/calculatorController.js	Khai báo router, nhận dữ liệu form, gọi Model và render View
-models/calculatorModel.js	Chứa logic cộng, trừ, nhân, chia
-views/calculator.pug	Giao diện nhập hai số và hiển thị kết quả
-public/styles.css	Định dạng giao diện trang web
+#### Phép chia
+
+![Kết quả phép chia](EXPRESS/my-express-app/images/vd6-chia.png)
 
 
-8.5. Luồng hoạt động MVC
-1. Người dùng truy cập /calculator từ trình duyệt.
-2. Express nhận request và chuyển tới router trong Controller.
-3. Controller gọi Model khi cần thực hiện phép tính.
-4. Model tính toán và trả kết quả cho Controller.
-5. Controller truyền dữ liệu sang template Pug.
-6. Pug tạo HTML, Express trả response về trình duyệt.
-7. CSS trong public được phục vụ qua middleware express.static.
-
-8.6. Chạy dự án
-Từ thư mục my-express-app, thực hiện:
-node app.js
-Mở trình duyệt:
-http://localhost:3000/calculator
-Nhập hai số, chọn phép tính và gửi biểu mẫu. Ứng dụng hiển thị kết quả tương ứng. Với phép chia, cần kiểm tra số chia khác 0; dữ liệu không hợp lệ phải được xử lý bằng thông báo lỗi phù hợp.
-9. Tổng hợp các lệnh đã sử dụng
-Lệnh	Công dụng
-node -v	Kiểm tra phiên bản Node.js
-npm -v	Kiểm tra phiên bản npm
-mkdir EXPRESS	Tạo thư mục
-cd EXPRESS	Di chuyển vào thư mục
-npm init -y	Khởi tạo package.json mặc định
-npm install express	Cài Express
-npm install pug	Cài Pug
-npm install express-handlebars	Cài Handlebars cho Express
-npm install express body-parser	Cài Express và body-parser
-node app.js	Chạy ứng dụng từ file app.js
-node express_route.js	Chạy ví dụ Route
-node express_middleware.js	Chạy ví dụ Middleware
-node express_pug.js	Chạy ví dụ Pug
-node express_handlebars.js	Chạy ví dụ Handlebars
-node express_errorhandling.js	Chạy ví dụ xử lý lỗi
-
-
-Lưu ý: Mỗi ví dụ đều sử dụng cổng 3000. Hãy dừng tiến trình đang chạy bằng Ctrl + C trước khi chạy ví dụ khác, hoặc đổi cổng để tránh lỗi EADDRINUSE.
-10. Kết quả đạt được
-Sau khi hoàn thành bài thực hành, người học có thể:
-- Khởi tạo và chạy một ứng dụng web bằng Express.js.
-- Tạo các route GET và đọc query parameter từ URL.
-- Viết middleware và hiểu vai trò của next().
-- Cấu hình và render giao diện bằng Pug hoặc Handlebars.
-- Nhận biết và xử lý lỗi đầu vào bằng error-handling middleware.
-- Tổ chức ứng dụng theo mô hình MVC, tách biệt Controller, Model, View và tài nguyên tĩnh.
-Kết quả cuối cùng: Ứng dụng máy tính chạy tại http://localhost:3000/calculator, nhận hai số từ form, thực hiện phép tính và hiển thị kết quả trên giao diện web.
+Mã nguồn và hình ảnh minh họa được lưu trong thư mục `Baitapvidu` trên GitHub. Các hình ảnh trong README được liên kết bằng đường dẫn tương đối để có thể hiển thị trực tiếp khi xem bài nộp trên GitHub.
